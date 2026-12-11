@@ -1,87 +1,87 @@
 ---
 layout: default
-title: 'Glossary'
+title: 'Glosario'
 ---
 
-# Glossary
+# Glosario
 
-This glossary focuses on terms that are specific to this course.
+Este glosario se centra en términos específicos de este curso.
 
 |  |  |
 | --- | --- |
-| α-helix | A common type of protein secondary structure in which the polypeptide backbone coils into a right-handed spiral. It is stabilised by regular hydrogen bonds between backbone atoms. They are illustrated in a ‘short cartoon form’ as a flat strip curled into a helix. |
-| acetylation | A post-translational modification in which an acetyl group (–COCH₃) is covalently attached to a protein, typically at lysine residues or the protein N-terminus, through an enzymatic reaction. |
-| active site | The specific region of an enzyme where a substrate binds, and a chemical reaction takes place. The active site is formed by a precise arrangement of amino acid side chains. |
-| affinity | The strength with which a ligand binds to a protein. |
-| amino acid | The basic building block of proteins. Each amino acid contains a central carbon attached to an amino group, a carboxyl group, a hydrogen atom, and a variable side chain (R-group) that determines its chemical properties. |
-| amphipathic | Describes a molecule or side chain that has both hydrophobic (water-repelling) and hydrophilic (water-interacting) regions. Amphipathic residues often sit at the boundary between a protein’s interior and the surrounding solvent. |
-| aromatic (in the chemical sense) | Refers to a ring-shaped structure with a stable arrangement of electrons shared across the ring (a conjugated π system). In proteins, aromatic side chains such as phenylalanine, tyrosine, and tryptophan can participate in stacking interactions. |
-| backbone (protein backbone) | The repeating chain of atoms that forms the structural framework of a protein, consisting of the sequence N–Cα–C. Side chains project outward from this backbone. |
-| β-sheet | A common type of protein secondary structure is formed when extended strands of the polypeptide chain align side by side. The strands are stabilised by hydrogen bonds between backbone atoms, creating a sheet-like structure. They are illustrated in a ‘short-form’ as a flat strip with an arrow at one end that indicates the direction of the amino acid sequence, pointing towards the C-terminus. |
-| binding pocket | A small, three-dimensional cavity on a protein where a specific molecule can bind through complementary shape and chemical interactions. |
-| C-terminus | The end of a polypeptide chain that contains a free carboxyl group (–COO⁻ or –COOH). By convention, protein sequences are written and read from the N-terminus to the C-terminus. |
-| carboxyl group | A chemical group consisting of a carbon atom double-bonded to oxygen and single-bonded to a hydroxyl group (–COOH). In proteins, it is part of the amino acid backbone and can carry a negative charge at different pH values. |
-| catalysis | The process of increasing the rate of a chemical reaction. |
-| central dogma | The principle describing the flow of genetic information in cells: DNA is transcribed into RNA, and RNA is translated into protein. |
-| charged | Describes a molecule or side chain that carries a net positive or negative electrical charge under specific conditions, such as a given pH. |
-| chirality | A property of a molecule that makes it non-superimposable on its mirror image, like left and right hands. With the exception of glycine, amino acids are chiral, and biological proteins are built from L-amino acids. |
-| codon | A sequence of three nucleotides in messenger RNA that specifies a particular amino acid or signals the start or stop of protein synthesis. |
-| codon usage bias | The tendency of an organism to prefer certain codons over others that encode the same amino acid. This preference is often linked to the availability of corresponding transfer RNAs (tRNAs). |
-| conformation | The specific three-dimensional arrangement of atoms in a molecule, particularly the shape adopted by a protein or a region of a protein. |
-| conserved residue | An amino acid that remains unchanged across related protein sequences from different organisms, often because it plays an important structural or functional role. |
-| cooperativity | A phenomenon in which binding at one site on a protein changes the affinity of other binding sites for the same molecule. |
-| degeneracy (of the genetic code) | The feature of the genetic code in which most amino acids are encoded by more than one codon. |
-| denaturation | Loss of a protein’s three-dimensional structure, usually resulting in loss of function. |
-| deprotonated | Describes a molecule or side chain that has lost a proton (H⁺). Deprotonation often changes the charge of the group. |
-| disulfide bond | A covalent bond formed between the sulphur atoms of two cysteine residues. Disulphide bonds help stabilise the three-dimensional structure of many proteins. |
-| domain | A distinct structural and functional unit within a protein. Many proteins contain multiple domains that can fold and function independently. |
-| electrostatic interaction | An attraction or repulsion between charged groups. In proteins, electrostatic interactions contribute to folding, stability, and molecular recognition. |
-| enzyme | A protein that speeds up (catalyses) a specific chemical reaction without being consumed in the process. |
-| folding pathway | The sequence of structural changes a polypeptide chain undergoes as it folds from a linear chain into its functional three-dimensional structure. |
-| genetic code | The set of rules by which sequences of three nucleotides (codons) in RNA specify amino acids during protein synthesis. |
-| glycosylation | A protein post-translational modification in which a carbohydrate is covalently attached to a protein through an enzymatic reaction. |
-| homology | Similarity between proteins or genes that arises from shared evolutionary ancestry. |
-| hydrogen bond | A weak interaction between a hydrogen atom bonded to an electronegative atom (such as oxygen or nitrogen) and another electronegative atom. Hydrogen bonds help stabilise protein structures. |
-| hydrophobic | Describes a molecule or side chain that does not interact favourably with water and tends to avoid aqueous environments. |
-| hydrophobic effect | The tendency of nonpolar (hydrophobic) groups to cluster together in water, reducing their exposure to the solvent. This is a major driving force in protein folding. |
-| ionisation | The process by which a molecule gains or loses a proton, resulting in a change in electrical charge. |
-| L-amino acids | The specific stereochemical form of amino acids is used to build biological proteins. All standard amino acids (except glycine, which is achiral) are incorporated in the L-configuration. |
-| ligand | A molecule that binds specifically to a protein, often at a defined binding site or pocket. |
-| methylation | A post-translational modification in which a methyl group (–CH₃) is covalently added to a protein, typically at lysine or arginine residues, through an enzymatic reaction. |
-| mutation | A change in the DNA sequence that may alter the amino acid sequence or function of a protein. |
-| missense mutation | A change in DNA that alters one codon so that it specifies a different amino acid in the protein. |
-| molecular complementarity | The degree to which the shape and chemical properties of two molecular surfaces fit together. |
-| multiple sequence alignment (MSA) | A method used to compare three or more protein (or DNA) sequences by aligning them to identify similarities and differences. MSAs help reveal conserved residues, functional motifs, and evolutionary relationships between related proteins. |
-| native structure | The properly folded, functional three-dimensional structure of a protein under physiological conditions. |
-| N-terminus | The end of a polypeptide chain that contains a free amino group (–NH₂ or –NH₃⁺). By convention, protein sequences are written and synthesised from the N-terminus to the C-terminus. |
-| pH | A measure of the acidity or basicity of a solution, reflecting the concentration of hydrogen ions (H⁺). |
-| phosphorylation | A reversible post-translational modification in which a phosphate group (PO₄³⁻) is enzymatically added to a protein, typically at serine, threonine, or tyrosine residues by specialized enzymes called kinases. |
-| pKa | The pH at which a chemical group is 50% protonated and 50% deprotonated. It indicates how readily a group gains or loses a proton. |
-| protonated | Describes a molecule or side chain that has gained a proton (H⁺). Protonation often changes the group’s charge. |
-| peptide bond | The covalent bond formed between the carboxyl group of one amino acid and the amino group of the next. This linkage joins amino acids into a polypeptide chain. |
-| peptide plane | The flat, rigid unit formed by the atoms involved in a peptide bond. Because the peptide bond has partial double-bond character, the atoms in this region lie in a single plane. |
-| phi (φ) angle | The torsion angle describing rotation around the bond between the nitrogen (N) and the alpha carbon (Cα) in the protein backbone. |
-| polar | Describes a molecule or side chain with an uneven distribution of electrical charge, allowing it to form hydrogen bonds and interact favourably with water. |
-| polypeptide | A linear chain of amino acids linked together by peptide bonds. A folded polypeptide forms a functional protein (or part of one). |
-| primary structure | The linear sequence of amino acids in a protein is written from the N-terminus to the C-terminus. |
-| psi (ψ) angle | The torsion angle describes rotation around the bond between the alpha carbon (Cα) and the carbonyl carbon (C) in the protein backbone. |
-| quaternary structure | The arrangement of multiple polypeptide chains into a functional protein complex. |
-| Ramachandran plot | A graph that shows the allowed combinations of phi (φ) and psi (ψ) backbone angles in proteins. It is used to visualise and evaluate protein conformations. |
-| residue | An amino acid within a polypeptide chain. The term refers to the portion of the original amino acid that remains after peptide bond formation. |
-| ribosome | The molecular machine in the cell that reads messenger RNA and assembles amino acids into a polypeptide chain during translation. |
-| salt bridge | An interaction between oppositely charged side chains in a protein, combining electrostatic attraction and often hydrogen bonding. |
-| secondary structure | Local, regularly repeating structures within a protein, such as α-helices and β-sheets, stabilised primarily by hydrogen bonds between backbone atoms. |
-| sequence identity | The percentage of positions in two aligned sequences that contain exactly the same amino acid. |
-| sequence similarity | The percentage of positions in two aligned sequences that contain either identical or chemically similar amino acids. |
-| side chain (R-group) | The variable chemical group attached to the alpha carbon of an amino acid. Side chains determine the chemical properties of each amino acid. |
-| silent mutation | A change in DNA that alters a codon but does not change the amino acid specified. |
-| stability | The tendency of a protein to remain in its folded, functional state under given conditions. |
-| structural motif | A recurring combination of secondary structural elements arranged in a specific three-dimensional pattern, often associated with a particular function. |
-| substrate | The molecule upon which an enzyme acts. |
-| Tertiary structure | The overall three-dimensional structure of a single polypeptide chain. |
-| three-dimensional structure | The complete spatial arrangement of all atoms in a protein, including how its polypeptide chain folds into a functional shape. |
-| torsion angle | The angle describing rotation around a bond in a molecule. In proteins, backbone torsion angles (φ and ψ) determine chain conformation. |
-| transcription | The process by which the information in a DNA sequence is copied into a complementary RNA molecule. |
-| translation | The process by which a ribosome reads the sequence of a messenger RNA (mRNA) and assembles the corresponding amino acids into a polypeptide chain. |
-| ubiquitination | A post-translational modification in which the small regulatory protein ubiquitin is attached to a protein through an enzymatic reaction. |
-| Van der Waals interaction | Weak, short-range interactions between atoms are caused by small, temporary fluctuations in electron distribution. Although individually weak, many van der Waals interactions together help stabilise protein structures and molecular packing. |
+| α-hélice | Un tipo común de estructura secundaria de proteína en la que la cadena polipeptídica se enrolla en una espiral dextrógira. Se estabiliza mediante enlaces de hidrógeno regulares entre átomos de la cadena principal. Se ilustran en una ‘forma de caricatura corta’ como una tira plana curvada en una hélice. |
+| acetilación | Una modificación postraduccional en la que un grupo acetilo (–COCH₃) se une covalentemente a una proteína, típicamente en residuos de lisina o en el N-terminal de la proteína, mediante una reacción enzimática. |
+| sitio activo | La región específica de una enzima donde se une un sustrato y tiene lugar una reacción química. El sitio activo se forma mediante una disposición precisa de las cadenas laterales de los aminoácidos. |
+| afinidad | La fuerza con la que un ligando se une a una proteína. |
+| aminoácido | El componente básico de las proteínas. Cada aminoácido contiene un carbono central unido a un grupo amino, un grupo carboxilo, un átomo de hidrógeno y una cadena lateral variable (grupo R) que determina sus propiedades químicas. |
+| anfifílico | Describe una molécula o cadena lateral que tiene regiones tanto hidrofóbicas (repelentes al agua) como hidrofílicas (interactuantes con el agua). Los residuos anfifílicos a menudo se encuentran en la frontera entre el interior de una proteína y el disolvente circundante. |
+| aromático (en el sentido químico) | Se refiere a una estructura en forma de anillo con una disposición estable de electrones compartidos a través del anillo (un sistema π conjugado). En las proteínas, las cadenas laterales aromáticas como la fenilalanina, la tirosina y el triptófano pueden participar en interacciones de apilamiento. |
+| cadena principal (cadena principal de la proteína) | La cadena repetitiva de átomos que forma el marco estructural de una proteína, que consiste en la secuencia N–Cα–C. Las cadenas laterales se proyectan hacia afuera de esta cadena principal. |
+| lámina β | Un tipo común de estructura secundaria de proteína que se forma cuando las cadenas extendidas del polipéptido se alinean lado a lado. Las hebras se estabilizan mediante enlaces de hidrógeno entre los átomos de la cadena principal, creando una estructura similar a una lámina. Se ilustran en una ‘forma corta’ como una tira plana con una flecha en un extremo que indica la dirección de la secuencia de aminoácidos, apuntando hacia el C-terminal. |
+| bolsillo de unión | Una pequeña cavidad tridimensional en una proteína donde una molécula específica puede unirse a través de una forma y interacciones químicas complementarias. |
+| C-terminal | El extremo de una cadena polipeptídica que contiene un grupo carboxilo libre (–COO⁻ o –COOH). Por convención, las secuencias de proteínas se escriben y se leen desde el N-terminal hasta el C-terminal. |
+| grupo carboxilo | Un grupo químico que consiste en un átomo de carbono unido doblemente a oxígeno y unido individualmente a un grupo hidroxilo (–COOH). En las proteínas, forma parte de la cadena principal de los aminoácidos y puede llevar una carga negativa a diferentes valores de pH. |
+| catálisis | El proceso de aumentar la velocidad de una reacción química. |
+| dogma central | El principio que describe el flujo de información genética en las células: el ADN se transcribe en ARN y el ARN se traduce en proteína. |
+| cargado | Describe una molécula o cadena lateral que lleva una carga eléctrica neta positiva o negativa en condiciones específicas, como un pH determinado. |
+| quiralidad | Una propiedad de una molécula que la hace no superponible a su imagen especular, como las manos izquierda y derecha. Con la excepción de la glicina, los aminoácidos son quirales y las proteínas biológicas están construidas a partir de L-aminoácidos. |
+| codón | Una secuencia de tres nucleótidos en el ARN mensajero que especifica un aminoácido particular o señala el inicio o el final de la síntesis de proteínas. |
+| sesgo en el uso de codones | La tendencia de un organismo a preferir ciertos codones sobre otros que codifican el mismo aminoácido. Esta preferencia a menudo está relacionada con la disponibilidad de ARN de transferencia (ARNt) correspondientes. |
+| conformación | La disposición tridimensional específica de los átomos en una molécula, particularmente la forma adoptada por una proteína o una región de una proteína. |
+| residuo conservado | Un aminoácido que permanece sin cambios en las secuencias de proteínas relacionadas de diferentes organismos, a menudo porque desempeña un papel estructural o funcional importante. |
+| cooperatividad | Un fenómeno en el que la unión en un sitio de una proteína cambia la afinidad de otros sitios de unión por la misma molécula. |
+| degeneración (del código genético) | La característica del código genético en la que la mayoría de los aminoácidos están codificados por más de un codón. |
+| desnaturalización | Pérdida de la estructura tridimensional de una proteína, que generalmente resulta en la pérdida de la función. |
+| desprotonado | Describe una molécula o cadena lateral que ha perdido un protón (H⁺). La desprotonación a menudo cambia la carga del grupo. |
+| enlace disulfuro | Un enlace covalente formado entre los átomos de azufre de dos residuos de cisteína. Los enlaces disulfuro ayudan a estabilizar la estructura tridimensional de muchas proteínas. |
+| dominio | Una unidad estructural y funcional distinta dentro de una proteína. Muchas proteínas contienen múltiples dominios que pueden plegarse y funcionar de forma independiente. |
+| interacción electrostática | Una atracción o repulsión entre grupos cargados. En las proteínas, las interacciones electrostáticas contribuyen al plegamiento, la estabilidad y el reconocimiento molecular. |
+| enzima | Una proteína que acelera (cataliza) una reacción química específica sin consumirse en el proceso. |
+| vía de plegamiento | La secuencia de cambios estructurales que sufre una cadena polipeptídica a medida que se pliega desde una cadena lineal hasta su estructura tridimensional funcional. |
+| código genético | El conjunto de reglas por las cuales las secuencias de tres nucleótidos (codones) en el ARN especifican los aminoácidos durante la síntesis de proteínas. |
+| glicosilación | Una modificación postraduccional de la proteína en la que un carbohidrato se une covalentemente a una proteína mediante una reacción enzimática. |
+| homología | Similitud entre proteínas o genes que surge de un ancestro evolutivo compartido. |
+| enlace de hidrógeno | Una interacción débil entre un átomo de hidrógeno unido a un átomo electronegativo (como oxígeno o nitrógeno) y otro átomo electronegativo. Los enlaces de hidrógeno ayudan a estabilizar las estructuras de las proteínas. |
+| hidrofóbico | Describe una molécula o cadena lateral que no interactúa favorablemente con el agua y tiende a evitar los ambientes acuosos. |
+| efecto hidrofóbico | La tendencia de los grupos no polares (hidrofóbicos) a agruparse en el agua, reduciendo su exposición al disolvente. Esta es una fuerza impulsora importante en el plegamiento de proteínas. |
+| ionización | El proceso por el cual una molécula gana o pierde un protón, lo que resulta en un cambio en la carga eléctrica. |
+| L-aminoácidos | La forma estereoquímica específica de los aminoácidos se utiliza para construir proteínas biológicas. Todos los aminoácidos estándar (excepto la glicina, que es aquiral) se incorporan en la configuración L. |
+| ligando | Una molécula que se une específicamente a una proteína, a menudo en un sitio o bolsillo de unión definido. |
+| metilación | Una modificación postraduccional en la que un grupo metilo (–CH₃) se une covalentemente a una proteína, típicamente en residuos de lisina o arginina, mediante una reacción enzimática. |
+| mutación | Un cambio en la secuencia de ADN que puede alterar la secuencia de aminoácidos o la función de una proteína. |
+| mutación sin sentido | Un cambio en el ADN que altera un codón de modo que especifique un aminoácido diferente en la proteína. |
+| complementariedad molecular | El grado en que la forma y las propiedades químicas de dos superficies moleculares encajan entre sí. |
+| alineamiento múltiple de secuencias (MSA) | Un método utilizado para comparar tres o más secuencias de proteínas (o ADN) alineándolas para identificar similitudes y diferencias. Los MSA ayudan a revelar residuos conservados, motivos funcionales y relaciones evolutivas entre proteínas relacionadas. |
+| estructura nativa | La estructura tridimensional correctamente plegada y funcional de una proteína en condiciones fisiológicas. |
+| N-terminal | El extremo de una cadena polipeptídica que contiene un grupo amino libre (–NH₂ o –NH₃⁺). Por convención, las secuencias de proteínas se escriben y se sintetizan desde el N-terminal hasta el C-terminal. |
+| pH | Una medida de la acidez o basicidad de una solución, que refleja la concentración de iones de hidrógeno (H⁺). |
+| fosforilación | Una modificación postraduccional reversible en la que un grupo fosfato (PO₄³⁻) se añade enzimáticamente a una proteína, típicamente en residuos de serina, treonina o tirosina por enzimas especializadas llamadas quinasas. |
+| pKa | El pH al que un grupo químico está al 50% protonado y al 50% desprotonado. Indica la facilidad con la que un grupo gana o pierde un protón. |
+| protonado | Describe una molécula o cadena lateral que ha ganado un protón (H⁺). La protonación a menudo cambia la carga del grupo. |
+| enlace peptídico | El enlace covalente formado entre el grupo carboxilo de un aminoácido y el grupo amino del siguiente. Este enlace une los aminoácidos en una cadena polipeptídica. |
+| plano peptídico | La unidad plana y rígida formada por los átomos involucrados en un enlace peptídico. Debido a que el enlace peptídico tiene un carácter de doble enlace parcial, los átomos de esta región se encuentran en un solo plano. |
+| ángulo phi (φ) | El ángulo de torsión que describe la rotación alrededor del enlace entre el nitrógeno (N) y el carbono alfa (Cα) en la cadena principal de la proteína. |
+| polar | Describe una molécula o cadena lateral con una distribución desigual de la carga eléctrica, lo que le permite formar enlaces de hidrógeno e interactuar favorablemente con el agua. |
+| polipéptido | Una cadena lineal de aminoácidos unidos por enlaces peptídicos. Un polipéptido plegado forma una proteína funcional (o parte de ella). |
+| estructura primaria | La secuencia lineal de aminoácidos en una proteína, escrita desde el N-terminal hasta el C-terminal. |
+| ángulo psi (ψ) | El ángulo de torsión que describe la rotación alrededor del enlace entre el carbono alfa (Cα) y el carbono carbonílico (C) en la cadena principal de la proteína. |
+| estructura cuaternaria | La disposición de múltiples cadenas polipeptídicas en un complejo proteico funcional. |
+| diagrama de Ramachandran | Un gráfico que muestra las combinaciones permitidas de ángulos de torsión de la cadena principal φ y ψ en las proteínas. Se utiliza para visualizar y evaluar las conformaciones de las proteínas. |
+| residuo | Un aminoácido dentro de una cadena polipeptídica. El término se refiere a la porción del aminoácido original que permanece después de la formación del enlace peptídico. |
+| ribosoma | La máquina molecular en la célula que lee el ARN mensajero y ensambla los aminoácidos en una cadena polipeptídica durante la traducción. |
+| puente salino | Una interacción entre cadenas laterales con carga opuesta en una proteína, que combina la atracción electrostática y, a menudo, la formación de enlaces de hidrógeno. |
+| estructura secundaria | Estructuras locales y repetitivas dentro de una proteína, como α-hélices y láminas β, estabilizadas principalmente por enlaces de hidrógeno entre los átomos de la cadena principal. |
+| identidad de secuencia | El porcentaje de posiciones en dos secuencias alineadas que contienen exactamente el mismo aminoácido. |
+| similitud de secuencia | El porcentaje de posiciones en dos secuencias alineadas que contienen aminoácidos idénticos o químicamente similares. |
+| cadena lateral (grupo R) | El grupo químico variable unido al carbono alfa de un aminoácido. Las cadenas laterales determinan las propiedades químicas de cada aminoácido. |
+| mutación silenciosa | Un cambio en el ADN que altera un codón pero no cambia el aminoácido especificado. |
+| estabilidad | La tendencia de una proteína a permanecer en su estado plegado y funcional en condiciones dadas. |
+| motivo estructural | Una combinación recurrente de elementos de estructura secundaria dispuestos en un patrón tridimensional específico, a menudo asociado con una función particular. |
+| sustrato | La molécula sobre la que actúa una enzima. |
+| estructura terciaria | La estructura tridimensional general de una sola cadena polipeptídica. |
+| estructura tridimensional | La disposición espacial completa de todos los átomos en una proteína, incluida la forma en que su cadena polipeptídica se pliega en una forma funcional. |
+| ángulo de torsión | El ángulo que describe la rotación alrededor de un enlace en una molécula. En las proteínas, los ángulos de torsión de la cadena principal (φ y ψ) determinan la conformación de la cadena. |
+| transcripción | El proceso por el cual la información en una secuencia de ADN se copia en una molécula de ARN complementaria. |
+| traducción | El proceso por el cual un ribosoma lee la secuencia de un ARN mensajero (ARNm) y ensambla los aminoácidos correspondientes en una cadena polipeptídica. |
+| ubiquitinación | Una modificación postraduccional en la que la pequeña proteína reguladora ubiquitina se une covalentemente a una proteína mediante una reacción enzimática. |
+| interacción de Van der Waals | Interacciones débiles y de corto alcance entre átomos causadas por pequeñas fluctuaciones temporales en la distribución de electrones. Aunque individualmente débiles, muchas interacciones de Van der Waals en conjunto ayudan a estabilizar las estructuras de las proteínas y el empaquetamiento molecular. |

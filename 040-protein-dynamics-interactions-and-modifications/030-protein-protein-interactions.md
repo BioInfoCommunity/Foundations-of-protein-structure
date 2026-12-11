@@ -1,21 +1,21 @@
 ---
 layout: default
-title: 'Protein-Protein interactions'
+title: 'Interacciones proteína-proteína'
 ---
 
-# Protein-Protein interactions
+# Interacciones proteína-proteína
 
-When proteins form a complex, the resulting interface is not a random patch of the protein’s surface. These areas are evolutionarily selected to ensure high specificity, meaning a protein can distinguish its correct partner from thousands of other cellular components.
+Cuando las proteínas forman un complejo, la interfaz resultante no es un parche aleatorio de la superficie de la proteína. Estas áreas son seleccionadas evolutivamente para asegurar una alta especificidad, lo que significa que una proteína puede distinguir a su pareja correcta de miles de otros componentes celulares.
 
-The bonds that stabilise an interface are the same as those that stabilise the interior of a protein: hydrophobic interactions, hydrogen bonds, and salt bridges (electrostatic attractions between oppositely charged side chains).
+Los enlaces que estabilizan una interfaz son los mismos que los que estabilizan el interior de una proteína: interacciones hidrofóbicas, enlaces de hidrógeno y puentes salinos (atracciones electrostáticas entre cadenas laterales con carga opuesta).
 
-The hydrophobic effect plays a dominant role here. The regions of a protein destined to be buried in an interface are generally less polar than the rest of the protein’s exposed surface.  When these nonpolar regions come together, they exclude water molecules, providing a major thermodynamic driving force for association. The released water molecules gain entropy, stabilising the complex.
+El efecto hidrofóbico juega un papel dominante aquí. Las regiones de una proteína destinadas a quedar enterradas en una interfaz son generalmente menos polares que el resto de la superficie expuesta de la proteína. Cuando estas regiones no polares se unen, excluyen las moléculas de agua, proporcionando una importante fuerza impulsora termodinámica para la asociación. Las moléculas de agua liberadas ganan entropía, estabilizando el complejo.
 
-Interestingly, the atomic packing at an interface is almost as dense as the interior of a protein. However, interfaces often trap “structural” water molecules. These are not merely bystanders; they can act as “molecular mortar,” filling gaps in the interface and extending the hydrogen-bonding network to bridge distances between the two proteins.
+Curiosamente, el empaquetamiento atómico en una interfaz es casi tan denso como el interior de una proteína. Sin embargo, las interfaces a menudo atrapan moléculas de agua “estructurales”. Estas no son meros espectadores; pueden actuar como “mortero molecular”, llenando los huecos en la interfaz y extendiendo la red de enlaces de hidrógeno para salvar las distancias entre las dos proteínas.
 
-In some cases, subunits are only partially folded on their own. It is only upon meeting their partner that they assume their final stable tertiary structure. In these instances, the interface is essential not only for function but also for the structural integrity of the proteins themselves.
+En algunos casos, las subunidades solo están parcialmente plegadas por sí solas. Solo al encontrarse con su pareja asumen su estructura terciaria estable final. En estos casos, la interfaz es esencial no solo para la función sino también para la integridad estructural de las propias proteínas.
 
-This highlights an important point: complementarity is not always pre-existing. In a phenomenon called induced fit, one or both binding partners may be relatively unstructured or flexible when alone. Upon binding, they undergo conformational changes to achieve the complementary state required for high-affinity interaction. This emphasises that protein structures are dynamic entities rather than rigid blocks, a theme we’ll explore further below.
+Esto destaca un punto importante: la complementariedad no siempre es preexistente. En un fenómeno llamado ajuste inducido, uno o ambos compañeros de unión pueden ser relativamente no estructurados o flexibles cuando están solos. Al unirse, sufren cambios conformacionales para lograr el estado complementario requerido para una interacción de alta afinidad. Esto enfatiza que las estructuras proteicas son entidades dinámicas en lugar de bloques rígidos, un tema que exploraremos más a fondo a continuación.
 
 <div class="molstar-viewer">
     <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />
@@ -2127,12 +2127,12 @@ This highlights an important point: complementarity is not always pre-existing. 
     </script>
 </div>
 
-## **Induced fit and conformational changes**
+## **Ajuste inducido y cambios conformacionales**
 
-The classical “lock and key” model of protein-ligand binding, proposed by [Emil Fischer in 1894](https://chemistry-europe.onlinelibrary.wiley.com/doi/abs/10.1002/cber.18940270364), envisions rigid partners whose shapes are pre-formed to match perfectly. While conceptually useful, this model is fundamentally incomplete because it ignores protein flexibility. In reality, both proteins in a complex are dynamic, and binding often involves conformational changes in one or both partners ([Tripathi, A., & Bankaitis, V. A., 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5764188/)).
+El modelo clásico de “llave y cerradura” de la unión proteína-ligando, propuesto por [Emil Fischer en 1894](https://chemistry-europe.onlinelibrary.wiley.com/doi/abs/10.1002/cber.18940270364), visualiza socios rígidos cuyas formas están preformadas para coincidir perfectamente. Aunque conceptualmente útil, este modelo es fundamentalmente incompleto porque ignora la flexibilidad de las proteínas. En realidad, tanto las proteínas en un complejo son dinámicas, y la unión a menudo implica cambios conformacionales en uno o ambos socios ([Tripathi, A., & Bankaitis, V. A., 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5764188/)).
 
-The concept of induced fit recognises that binding can drive conformational changes. A protein may exist in a relatively open or disordered state when free in solution. Upon encountering its binding partner, favourable interactions begin to form, and the free energy gained from these interactions provides thermodynamic impetus for conformational changes that optimise the interface. The protein effectively moulds itself around the ligand, achieving better complementarity than existed in the initial encounter.
+El concepto de ajuste inducido reconoce que la unión puede impulsar cambios conformacionales. Una proteína puede existir en un estado relativamente abierto o desordenado cuando está libre en solución. Al encontrarse con su socio de unión, comienzan a formarse interacciones favorables, y la energía libre ganada de estas interacciones proporciona un impulso termodinámico para los cambios conformacionales que optimizan la interfaz. La proteína efectivamente se moldea alrededor del ligando, logrando una mejor complementariedad de la que existía en el encuentro inicial.
 
-Many proteins undergo substantial domain movements upon binding. The driving force for this conformational change is the formation of new, favourable interactions (hydrogen bonds, van der Waals contacts, electrostatic attractions), which lowers the overall energy of the complex. Additionally, the displacement of ordered water molecules from hydrophobic pockets or surfaces increases the system’s entropy, providing additional thermodynamic impetus for complex formation.
+Muchas proteínas experimentan movimientos sustanciales de dominio al unirse. La fuerza impulsora de este cambio conformacional es la formación de nuevas interacciones favorables (enlaces de hidrógeno, contactos de van der Waals, atracciones electrostáticas), que disminuyen la energía total del complejo. Además, el desplazamiento de moléculas de agua ordenadas de los bolsillos o superficies hidrofóbicas aumenta la entropía del sistema, proporcionando un impulso termodinámico adicional para la formación del complejo.
 
-This flexibility helps explain how many drugs that don’t obviously resemble the natural ligand can still bind tightly; both the drug and the binding site can adjust to accommodate differences in shape, provided enough favourable interactions can be made.
+Esta flexibilidad ayuda a explicar cómo muchos fármacos que no se parecen obviamente al ligando natural aún pueden unirse con fuerza; tanto el fármaco como el sitio de unión pueden ajustarse para acomodar las diferencias de forma, siempre que se puedan establecer suficientes interacciones favorables.

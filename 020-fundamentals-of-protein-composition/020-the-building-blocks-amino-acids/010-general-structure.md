@@ -1,17 +1,17 @@
 ---
 layout: default
-title: 'Side chain chemistry'
+title: 'Química de las cadenas laterales'
 ---
 
-# Side chain chemistry
+# Química de las cadenas laterales
 
-While the backbone of every amino acid is identical, the chemical properties of the R group (side chain) vary widely. A range of terms is used to describe side chains, reflecting differences in:
+Aunque la estructura principal de cada aminoácido es idéntica, las propiedades químicas del grupo R (cadena lateral) varían ampliamente. Se utiliza una variedad de términos para describir las cadenas laterales, reflejando diferencias en:
 
-* Physical size: e.g. small or bulky
-* Conformational flexibility: e.g. rigid or flexible
-* Physiochemical properties: such as being electrically charged, hydrophilic, polar, hydrophobic, non-polar, acidic or basic.
+* Tamaño físico: por ejemplo, pequeño o voluminoso
+* Flexibilidad conformacional: por ejemplo, rígida o flexible
+* Propiedades fisicoquímicas: como estar cargada eléctricamente, hidrofílica, polar, hidrofóbica, no polar, ácida o básica.
 
-These differences dictate where residues prefer to sit in a folded protein, how proteins interact with other molecules and whether mutations disrupt structure or function.
+Estas diferencias dictan dónde prefieren sentarse los residuos en una proteína plegada, cómo las proteínas interactúan con otras moléculas y si las mutaciones interrumpen la estructura o la función.
 
 <div style="max-width: 850px; margin: 0 auto; text-align: center;">
   <img loading="lazy" decoding="async" src="https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/wp-content/uploads/sites/311/2026/02/residues.png"
@@ -20,24 +20,24 @@ These differences dictate where residues prefer to sit in a folded protein, how 
        height="800"
        style="display: block; margin-left: auto; margin-right: auto;">
 </div>
-<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Residues are grouped by the chemical properties of their side chains. The chart includes 3-letter and 1-letter codes along with the chemical structure of the R-group.</figcaption>
+<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Los residuos se agrupan por las propiedades químicas de sus cadenas laterales. El gráfico incluye códigos de 3 y 1 letra junto con la estructura química del grupo R.</figcaption>
 
-For clarity, we group amino acids into broad physicochemical classes. These categories are simplifications; many residues fit more than one description,  but they are extremely useful for structural reasoning.
+Para mayor claridad, agrupamos los aminoácidos en amplias clases fisicoquímicas. Estas categorías son simplificaciones; muchos residuos encajan en más de una descripción, pero son extremadamente útiles para el razonamiento estructural.
 
-**Hydrophobic (non-polar)** side chains do not interact favourably with water. They tend to cluster together to avoid the aqueous solvent, much like oil droplets in a glass of water.  This tendency to bury nonpolar groups away from water is called the hydrophobic effect. It is a major driving force for folding; we will return to why it is so powerful (in thermodynamic terms) in the next section when we discuss how whole proteins collapse and stabilise their folds.
+Las cadenas laterales **hidrofóbicas (no polares)** no interactúan favorablemente con el agua. Tienden a agruparse para evitar el disolvente acuoso, al igual que las gotas de aceite en un vaso de agua. Esta tendencia a enterrar los grupos no polares lejos del agua se llama el efecto hidrofóbico. Es una fuerza impulsora importante para el plegamiento; volveremos a por qué es tan potente (en términos termodinámicos) en la siguiente sección cuando discutamos cómo las proteínas enteras colapsan y estabilizan sus pliegues.
 
-* Hydrophobic amino acids include: alanine (Ala A); valine (Val, V); isoleucine (Ile, I); leucine (Leu, L); methionine (Met, M); phenylalanine (Phe, F); tyrosine (Tyr, Y); tryptophan (Trp, W).
-* Alanine has a very simple side chain: a single methyl group (CH3), which is chemically inert.
-* Isoleucine and leucine, as their names suggest, are isomers differing in the arrangement of methylene and methyl groups.
-* Phenylalanine (Phe, F); tyrosine (Tyr, Y); tryptophan (Trp, W) are special hydrophobic residues that contain an aromatic structure, that is a carbon ring.
-* Although tyrosine and tryptophan are classified as hydrophobic, they also contain polar functional groups, making them amphipathic (i.e. having both hydrophilic and hydrophobic properties). As a result, they are often found at the interface between the hydrophobic core and the surrounding solvent (the aqueous environment a protein lives in)
-* Methionine (Met, M) contains a flexible sulphur-bearing chain. Though classified as hydrophobic due to its hydrocarbon backbone, the sulphur provides some polarity. Methionine serves as the universal start codon for protein synthesis (AUG), meaning that every protein begins with methionine, though it is often removed post-translationally.
+* Los aminoácidos hidrofóbicos incluyen: alanina (Ala, A); valina (Val, V); isoleucina (Ile, I); leucina (Leu, L); metionina (Met, M); fenilalanina (Phe, F); tirosina (Tyr, Y); triptófano (Trp, W).
+* La alanina tiene una cadena lateral muy simple: un único grupo metilo (CH3), que es químicamente inerte.
+* La isoleucina y la leucina, como sugieren sus nombres, son isómeros que difieren en la disposición de los grupos metileno y metilo.
+* La fenilalanina (Phe, F); tirosina (Tyr, Y); triptófano (Trp, W) son residuos hidrofóbicos especiales que contienen una estructura aromática, es decir, un anillo de carbono.
+* Aunque la tirosina y el triptófano se clasifican como hidrofóbicos, también contienen grupos funcionales polares, lo que los hace anfifílicos (es decir, que tienen propiedades hidrofílicas e hidrofóbicas). Como resultado, a menudo se encuentran en la interfaz entre el núcleo hidrofóbico y el disolvente circundante (el entorno acuoso en el que vive una proteína).
+* La metionina (Met, M) contiene una cadena flexible que contiene azufre. Aunque se clasifica como hidrofóbica debido a su columna vertebral de hidrocarburos, el azufre proporciona cierta polaridad. La metionina sirve como codón de inicio universal para la síntesis de proteínas (AUG), lo que significa que todas las proteínas comienzan con metionina, aunque a menudo se elimina postraduccionalmente.
 
-**Polar, uncharged** side chains can form hydrogen bonds but do not carry a net electrical charge at physiological pH. Due to their ability to interact favourably with water, polar, uncharged residues are often found on the surface of proteins where they contribute to protein solubility and stability. They are also frequently located within binding pockets or active sites, where hydrogen bonding is critical for molecular recognition and catalysis.
+**Polares, no cargadas** las cadenas laterales pueden formar enlaces de hidrógeno pero no llevan una carga eléctrica neta a pH fisiológico. Debido a su capacidad para interactuar favorablemente con el agua, los residuos polares, no cargados, se encuentran a menudo en la superficie de las proteínas donde contribuyen a la solubilidad y estabilidad de la proteína. También se localizan con frecuencia dentro de los bolsillos de unión o sitios activos, donde los enlaces de hidrógeno son críticos para el reconocimiento molecular y la catálisis.
 
-* Residues in this class are: serine (Ser, S); threonine (Thr, T); asparagine (Asn, N); and glutamine (Gln, Q).
-* One of the most important reactions to a serine or threonine side chain is the addition of a phosphate group to create phosphoserine or phosphothreonine.  This occurs as a post-translational modification in the cell after protein synthesis on the ribosome and is important in protein–protein interactions and intracellular signalling pathways.
-* Cysteine (Cys, C) contains a thiol (–SH) group that can form disulphide bonds with other cysteine residues. When two cysteines are close in the structure, the two sulphur atoms will form a covalent bond of similar strength to the peptide bond between sequential amino acids. Disulphide bonds are much stronger than non-covalent hydrogen bonds, and they play an important role in stabilising the three-dimensional structure of many proteins, particularly those that function outside of the cell.
+* Los residuos en esta clase son: serina (Ser, S); treonina (Thr, T); asparagina (Asn, N); y glutamina (Gln, Q).
+* Una de las reacciones más importantes a una cadena lateral de serina o treonina es la adición de un grupo fosfato para crear fosfoserina o fosfotreonina. Esto ocurre como una modificación postraduccional en la célula después de la síntesis de proteínas en el ribosoma y es importante en las interacciones proteína-proteína y las vías de señalización intracelular.
+* La cisteína (Cys, C) contiene un grupo tiol (–SH) que puede formar enlaces disulfuro con otros residuos de cisteína. Cuando dos cisteínas están cerca en la estructura, los dos átomos de azufre formarán un enlace covalente de similar resistencia al enlace peptídico entre aminoácidos secuenciales. Los enlaces disulfuro son mucho más fuertes que los enlaces de hidrógeno no covalentes, y desempeñan un papel importante en la estabilización de la estructura tridimensional de muchas proteínas, particularmente aquellas que funcionan fuera de la célula.
 
 <div style="max-width: 850px; margin: 0 auto; text-align: center;">
   <img loading="lazy" decoding="async" src="https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/wp-content/uploads/sites/311/2026/02/image-24.png"
@@ -46,20 +46,20 @@ For clarity, we group amino acids into broad physicochemical classes. These cate
        height="300"
        style="display: block; margin-left: auto; margin-right: auto;">
 </div>
-<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">This schematic illustrates the formation of a disulphide bond, a covalent linkage between two cysteine residues. Each cysteine contains a reactive thiol group (–SH) in its side chain. When two cysteines come into close proximity in an oxidising environment, their thiol groups lose hydrogen atoms and form a sulphur–sulphur (S–S) bond. This covalent bridge links either two regions of the same polypeptide or two separate chains, stabilising the three-dimensional structure of the protein.</figcaption>
+<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Este esquema ilustra la formación de un enlace disulfuro, un enlace covalente entre dos residuos de cisteína. Cada cisteína contiene un grupo tiol reactivo (–SH) en su cadena lateral. Cuando dos cisteínas se acercan en un entorno oxidante, sus grupos tiol pierden átomos de hidrógeno y forman un enlace azufre-azufre (S–S). Este puente covalente une dos regiones del mismo polipéptido o dos cadenas separadas, estabilizando la estructura tridimensional de la proteína.</figcaption>
 
-**Charged amino acids** have side chains that carry a net positive or negative charge. These residues interact strongly with water and are therefore most commonly found on the surface of proteins where they contribute to solubility and molecular interactions. Charged residues can be divided into positively charged (basic) and negatively charged (acidic) side chains.
+**Aminoácidos cargados** tienen cadenas laterales que llevan una carga neta positiva o negativa. Estos residuos interactúan fuertemente con el agua y, por lo tanto, se encuentran con mayor frecuencia en la superficie de las proteínas donde contribuyen a la solubilidad y las interacciones moleculares. Los residuos cargados se pueden dividir en cadenas laterales cargadas positivamente (básicas) y cargadas negativamente (ácidas).
 
-* Positively charged (basic) amino acids include lysine (Lys, K): arginine (Arg, R); and histidine (His, H). Lysine and arginine are almost always positively charged at physiological pH, while histidine can exist in either a charged or uncharged state, allowing it to play important roles in pH-sensitive interactions and enzyme catalysis.
-* Negatively charged (acidic) amino acids include aspartic acid (Asp, D); and glutamic acid (Glu, E), which carry a negative charge due to their carboxylate-containing side chains.
-* Electrostatic interactions between oppositely charged residues, often referred to as salt bridges, help stabilise protein structures and are important in protein-protein interactions and ligand binding.
+* Los aminoácidos cargados positivamente (básicos) incluyen lisina (Lys, K); arginina (Arg, R); e histidina (His, H). La lisina y la arginina casi siempre están cargadas positivamente a pH fisiológico, mientras que la histidina puede existir en un estado cargado o no cargado, lo que le permite desempeñar papeles importantes en las interacciones sensibles al pH y la catálisis enzimática.
+* Los aminoácidos cargados negativamente (ácidos) incluyen ácido aspártico (Asp, D); y ácido glutámico (Glu, E), que llevan una carga negativa debido a sus cadenas laterales que contienen carboxilato.
+* Las interacciones electrostáticas entre residuos con carga opuesta, a menudo denominadas puentes salinos, ayudan a estabilizar las estructuras de las proteínas y son importantes en las interacciones proteína-proteína y la unión de ligandos.
 
-The **special cases:** these amino acids have unique structural effects that often dictate the path of the polypeptide backbone (e.g., Cysteine, Proline, Glycine).
+Los **casos especiales:** estos aminoácidos tienen efectos estructurales únicos que a menudo dictan el camino de la cadena polipeptídica (por ejemplo, Cisteína, Prolina, Glicina).
 
-* Glycine (Gly, G) is the simplest amino acid; it has a single hydrogen atom (which is much smaller than a carbon) as its side chain, making it the smallest amino acid.  It is achiral and extremely flexible. The absence of any significant functional group means that it possesses little intrinsic chemical reactivity. For structure interpretation, glycine is often enriched in tight turns and flexible hinges, and it can appear in conformations that would be sterically impossible for most other residues.
-* Proline (Pro, P) is structurally unique because its side chain forms a cyclic ring by bonding back to the amino nitrogen, creating a secondary amine (an imino acid). This rigid structure restricts backbone flexibility and often introduces bends or kinks in protein structures, frequently disrupting regular secondary structures such as α-helices
+* Glicina (Gly, G) es el aminoácido más simple; tiene un único átomo de hidrógeno (que es mucho más pequeño que un carbono) como cadena lateral, lo que la convierte en el aminoácido más pequeño. Es aquiral y extremadamente flexible. La ausencia de cualquier grupo funcional significativo significa que posee poca reactividad química intrínseca. Para la interpretación estructural, la glicina a menudo se enriquece en giros ajustados y bisagras flexibles, y puede aparecer en conformaciones que serían estéricamente imposibles para la mayoría de los otros residuos.
+* Prolina (Pro, P) es estructuralmente única porque su cadena lateral forma un anillo cíclico al unirse nuevamente al nitrógeno amino, creando una amina secundaria (un ácido imino). Esta estructura rígida restringe la flexibilidad de la cadena principal y a menudo introduce curvas o dobleces en las estructuras de las proteínas, interrumpiendo con frecuencia estructuras secundarias regulares como las α-hélices.
 
-Importantly, these properties are not mutually exclusive, and individual amino acids are often described using multiple descriptors. For example, Tryptophan (Trp, W) is defined by its fused indole ring system, which classifies it as a bulky, aromatic amino acid. While its carbon skeleton is inherently non-polar, the secondary amine within the ring provides a dipole that allows it to function as a hydrogen bond donor. It is normal for this terminology to feel unfamiliar at first, and developing comfort with the language used by protein biologists comes with time and practice.
+Es importante destacar que estas propiedades no son mutuamente excluyentes, y los aminoácidos individuales a menudo se describen utilizando múltiples descriptores. Por ejemplo, el Triptófano (Trp, W) se define por su sistema de anillos de indol fusionados, lo que lo clasifica como un aminoácido voluminoso y aromático. Si bien su esqueleto de carbono es inherentemente no polar, la amina secundaria dentro del anillo proporciona un dipolo que le permite funcionar como donante de enlaces de hidrógeno. Es normal que esta terminología te resulte extraña al principio, y desarrollar comodidad con el lenguaje utilizado por los biólogos de proteínas requiere tiempo y práctica.
 
 <div style="max-width: 850px; margin: 0 auto; text-align: center;">
   <img loading="lazy" decoding="async" src="https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/wp-content/uploads/sites/311/2026/02/image-18.png"
@@ -68,6 +68,6 @@ Importantly, these properties are not mutually exclusive, and individual amino a
        height="700"
        style="display: block; margin-left: auto; margin-right: auto;">
 </div>
-<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">This Venn diagram demonstrates that the physicochemical categories used to group amino acids are not mutually exclusive, as many amino acids possess multiple distinct properties simultaneously.</figcaption>
+<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Este diagrama de Venn demuestra que las categorías fisicoquímicas utilizadas para agrupar los aminoácidos no son mutuamente excluyentes, ya que muchos aminoácidos poseen múltiples propiedades distintas simultáneamente.</figcaption>
 
-<p><a class="vf-button vf-button--secondary vf-button--sm" href="https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/fundamentals-of-protein-composition/the-building-blocks-amino-acids/general-structure/">Take the quiz on EMBL-EBI Training</a></p>
+<p><a class="vf-button vf-button--secondary vf-button--sm" href="https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/fundamentals-of-protein-composition/the-building-blocks-amino-acids/general-structure/">Realiza el cuestionario en EMBL-EBI Training</a></p>

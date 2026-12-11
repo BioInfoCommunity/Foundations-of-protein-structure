@@ -1,27 +1,27 @@
 ---
 layout: default
-title: 'The central dogma: from information to action'
+title: 'El dogma central: de la información a la acción'
 ---
 
-# The central dogma: from information to action
+# El dogma central: de la información a la acción
 
-The “central dogma” of molecular biology describes the directional flow of information within a cell:
+El “dogma central” de la biología molecular describe el flujo direccional de la información dentro de una célula:
 
-DNA
+ADN
 →
-RNA
+ARN
 →
-Protein
+Proteína
 
-* DNA serves as the long-term storage of genetic information, encoding the instructions required to build proteins; it contains the “blueprints”.
-* RNA acts as a transient messenger. During transcription, a specific protein-coding gene sequence is copied into messenger RNA (mRNA). This molecule is less stable than DNA, allowing the cell to quickly upregulate or downregulate the production of specific proteins in response to environmental changes.
-* Proteins are the final functional product. During translation, the cellular machinery (i.e. the ribosome) reads the mRNA sequence to assemble a polypeptide chain made of amino acids.
+* El ADN sirve como el almacenamiento a largo plazo de la información genética, codificando las instrucciones necesarias para construir proteínas; contiene los “planos”.
+* El ARN actúa como un mensajero transitorio. Durante la transcripción, una secuencia específica de un gen codificante de proteínas se copia en ARN mensajero (ARNm). Esta molécula es menos estable que el ADN, lo que permite a la célula aumentar o disminuir rápidamente la producción de proteínas específicas en respuesta a los cambios ambientales.
+* Las proteínas son el producto funcional final. Durante la traducción, la maquinaria celular (es decir, el ribosoma) lee la secuencia de ARNm para ensamblar una cadena polipeptídica hecha de aminoácidos.
 
-The polypeptide chain does not remain linear for long. Depending on the chemical properties of the amino acids in the chain and their interaction with one another, the chain folds into a specific three-dimensional shape (described in more detail below). The amino acid sequence determines how the chain folds. The folded structure then enables biological function.
+La cadena polipeptídica no permanece lineal por mucho tiempo. Dependiendo de las propiedades químicas de los aminoácidos en la cadena y su interacción entre sí, la cadena se pliega en una forma tridimensional específica (descrita con más detalle a continuación). La secuencia de aminoácidos determina cómo se pliega la cadena. La estructura plegada luego permite la función biológica.
 
-In summary: DNA encodes RNA. RNA specifies protein sequence. Sequence determines structure. Structure enables function.
+En resumen: el ADN codifica el ARN. El ARN especifica la secuencia de proteínas. La secuencia determina la estructura. La estructura permite la función.
 
-Why study proteins? Proteins underpin every aspect of biological activity.
+¿Por qué estudiar las proteínas? Las proteínas sustentan todos los aspectos de la actividad biológica.
 
 <div style="max-width: 850px; margin: 0 auto; text-align: center;">
   <img loading="lazy" decoding="async" src="https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/wp-content/uploads/sites/311/2026/02/image-17-1024x683.png"
@@ -30,15 +30,15 @@ Why study proteins? Proteins underpin every aspect of biological activity.
        height="700"
        style="display: block; margin-left: auto; margin-right: auto;">
 </div>
-<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">This diagram represents the pathways of genetic information transfer, beginning with DNAreplication, the process by which a DNA molecule is copied to maintain the genetic blueprint. While most information flows through transcription to create RNA, unique cases like retroviruses can &#8220;flip the script&#8221; by using reverse transcription to turn RNA back into DNA. The messenger RNA is then translated into amino acids to direct the assembly of a specific Protein Structure, which then takes on its specific protein function within the cell.</figcaption>
+<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Este diagrama representa las vías de transferencia de información genética, comenzando con la replicación del ADN, el proceso por el cual se copia una molécula de ADN para mantener el plano genético. Si bien la mayor parte de la información fluye a través de la transcripción para crear ARN, casos únicos como los retrovirus pueden “dar la vuelta a la tortilla” utilizando la transcripción inversa para convertir el ARN nuevamente en ADN. El ARN mensajero se traduce luego en aminoácidos para dirigir el ensamblaje de una Estructura de Proteína específica, que luego asume su función proteica específica dentro de la célula.</figcaption>
 
-## **The genetic code: Redundancy and robustness**
+## **El código genético: Redundancia y robustez**
 
-The ribosome reads mRNA in groups of three nucleotides called **codons**. With four possible bases (A, U, C, G), there are 4<sup>3</sup> = 64 possible codon combinations, yet only 20 standard amino acids. Because there are more codons (64) than amino acids (20), most amino acids are encoded by more than one codon. This feature is called degeneracy. For example, Glycine is encoded by the GGU, GGC, GGA and GGG codons. This redundancy provides critical biological robustness against mutations:
+El ribosoma lee el ARNm en grupos de tres nucleótidos llamados **codones**. Con cuatro bases posibles (A, U, C, G), hay 4<sup>3</sup> = 64 posibles combinaciones de codones, pero solo 20 aminoácidos estándar. Debido a que hay más codones (64) que aminoácidos (20), la mayoría de los aminoácidos están codificados por más de un codón. Esta característica se llama degeneración. Por ejemplo, la Glicina está codificada por los codones GGU, GGC, GGA y GGG. Esta redundancia proporciona una robustez biológica crítica contra las mutaciones:
 
-* If a DNA change results in a different codon that still specifies the same amino acid (e.g., GGT → GGC), the protein’s primary structure remains unchanged. These are often called **“silent” mutations**, though they can occasionally influence translation speed.
-* If the change results in a different amino acid (a “missense” mutation), it can alter the protein’s physicochemical properties. Replacing a small, neutral amino acid with a large, charged one can disrupt the protein’s internal packing, potentially leading to misfolding or loss of function.
-* However, consider a DNA mutation where a cytosine in an arginine codon (CGA) changes to a thymine (C → T). This alters the codon to TGA (STOP), resulting in premature termination that produces a truncated, likely nonfunctional protein. Such **nonsense mutations** typically have severe consequences.
+* Si un cambio en el ADN resulta en un codón diferente que aún especifica el mismo aminoácido (por ejemplo, GGT → GGC), la estructura primaria de la proteína permanece sin cambios. Estas a menudo se denominan **“mutaciones silenciosas”**, aunque ocasionalmente pueden influir en la velocidad de la traducción.
+* Si el cambio resulta en un aminoácido diferente (una mutación “de sentido alterado”), puede alterar las propiedades fisicoquímicas de la proteína. Reemplazar un aminoácido pequeño y neutro con uno grande y cargado puede alterar el empaquetamiento interno de la proteína, lo que podría provocar un plegamiento incorrecto o una pérdida de función.
+* Sin embargo, considera una mutación en el ADN donde una citosina en un codón de arginina (CGA) cambia a una timina (C → T). Esto altera el codón a TGA (STOP), lo que resulta en una terminación prematura que produce una proteína truncada, probablemente no funcional. Estas **mutaciones sin sentido** suelen tener consecuencias graves.
 
 <div style="max-width: 850px; margin: 0 auto; text-align: center;">
   <img loading="lazy" decoding="async" src="https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/wp-content/uploads/sites/311/2026/02/codon-deg-1.png"
@@ -47,8 +47,8 @@ The ribosome reads mRNA in groups of three nucleotides called **codons**. With f
        height="700"
        style="display: block; margin-left: auto; margin-right: auto;">
 </div>
-<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">The standard RNA genetic code table. This grid illustrates the universal mapping of 64 mRNA triplet codons to the 20 standard amino acids used in protein biosynthesis. The table is organised by the position of the nucleotides within the triplet: the first letter (left axis), second letter (top axis), and third letter (right axis). The start codon (AUG), which codes for Methionine (Met), is highlighted in red, signifying the initiation site of translation. The three stop codons (UAA, UAG, UGA) are shown in bold; these signal the termination of the polypeptide chain.</figcaption>
+<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">La tabla estándar del código genético del ARN. Esta cuadrícula ilustra el mapeo universal de 64 tripletes de codones de ARNm a los 20 aminoácidos estándar utilizados en la biosíntesis de proteínas. La tabla está organizada por la posición de los nucleótidos dentro del triplete: la primera letra (eje izquierdo), la segunda letra (eje superior) y la tercera letra (eje derecho). El codón de inicio (AUG), que codifica para Metionina (Met), se destaca en rojo, lo que indica el sitio de inicio de la traducción. Los tres codones de parada (UAA, UAG, UGA) se muestran en negrita; estos señalan la terminación de la cadena polipeptídica.</figcaption>
 
-This matters for structural biology because many sequence changes are structurally tolerated (no large fold change) yet can still alter stability, binding, or regulation. Seeing where a specific amino acid sits in the 3D structure makes it easier to understand how a mutation might change stability or function.
+Esto es importante para la biología estructural porque muchos cambios en la secuencia son estructuralmente tolerados (sin un gran cambio en el plegamiento) pero aún pueden alterar la estabilidad, la unión o la regulación. Ver dónde se encuentra un aminoácido específico en la estructura 3D facilita la comprensión de cómo una mutación podría cambiar la estabilidad o la función.
 
-While the genetic code is universal, different organisms exhibit **codon usage bias**. Although several codons might code for the same amino acid, a specific organism (e.g. *E. coli* versus a human cell) may “prefer” one over the others. This preference often matches the availability of transfer RNAs (tRNAs), the molecules that carry amino acids to the ribosome ([Yi Liu, Qian Yang, Fangzhou Zhao, 2021](https://doi.org/10.1146/annurev-biochem-071320-112701)). Codon optimisation can dramatically improve protein expression yields.
+Aunque el código genético es universal, diferentes organismos exhiben **sesgo en el uso de codones**. Aunque varios codones pueden codificar para el mismo aminoácido, un organismo específico (por ejemplo, *E. coli* versus una célula humana) puede “preferir” uno sobre los demás. Esta preferencia a menudo coincide con la disponibilidad de ARN de transferencia (ARNt), las moléculas que transportan aminoácidos al ribosoma ([Yi Liu, Qian Yang, Fangzhou Zhao, 2021](https://doi.org/10.1146/annurev-biochem-071320-112701)). La optimización de codones puede mejorar drásticamente los rendimientos de la expresión de proteínas.

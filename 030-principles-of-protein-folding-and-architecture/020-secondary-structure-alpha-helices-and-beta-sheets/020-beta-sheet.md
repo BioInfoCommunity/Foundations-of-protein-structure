@@ -1,15 +1,15 @@
 ---
 layout: default
-title: 'β-sheet'
+title: 'lámina β'
 ---
 
-# β-sheet
+# Lámina β
 
-The second major structural element found in globular proteins is the β-sheet. Unlike α-helices, which form from a single continuous stretch of sequence, β-sheets are built from multiple extended strands that lie alongside each other, connected by inter-strand hydrogen bonds. These strands can be quite far apart in the amino acid sequence but come together in three-dimensional space to form a sheet-like structure.
+El segundo elemento estructural principal que se encuentra en las proteínas globulares es la lámina β. A diferencia de las α-hélices, que se forman a partir de un único tramo continuo de secuencia, las láminas β se construyen a partir de múltiples hebras extendidas que se encuentran una al lado de la otra, conectadas por enlaces de hidrógeno interhebra. Estas hebras pueden estar bastante separadas en la secuencia de aminoácidos, pero se unen en el espacio tridimensional para formar una estructura similar a una lámina.
 
-Each individual β-strand adopts an extended conformation quite different from the tightly coiled α-helix. The backbone is stretched out, with approximate dihedral angles φ ≈ -120° and ψ ≈ +120°. When two or more of these extended strands align side-by-side, hydrogen bonds form between the carbonyl oxygen of one strand and the amide hydrogen of the neighbouring strand, creating a pleated sheet structure.
+Cada hebra β individual adopta una conformación extendida bastante diferente a la α-hélice fuertemente enrollada. El esqueleto se estira, con ángulos diedros aproximados φ ≈ -120° y ψ ≈ +120°. Cuando dos o más de estas hebras extendidas se alinean lado a lado, se forman enlaces de hidrógeno entre el oxígeno carbonílico de una hebra y el hidrógeno amida de la hebra vecina, creando una estructura de lámina plegada.
 
-β-sheets can be arranged in two different orientations.  These strands can run in the same direction (parallel) or in opposite directions (antiparallel), with the latter forming stronger, more linear hydrogen bonds. This structure can be thought of as a thread that is woven up and down through the fabric, offering strong interactions found at the core of many proteins. Side chains appear on the top or bottom of the structure in an alternating fashion, which can provide charge or hydrophobicity on one or both faces.
+Las láminas β se pueden organizar en dos orientaciones diferentes. Estas hebras pueden correr en la misma dirección (paralelas) o en direcciones opuestas (antiparalelas), siendo estas últimas las que forman enlaces de hidrógeno más fuertes y más lineales. Esta estructura se puede pensar como un hilo que se teje hacia arriba y hacia abajo a través de la tela, ofreciendo fuertes interacciones que se encuentran en el núcleo de muchas proteínas. Las cadenas laterales aparecen en la parte superior o inferior de la estructura de forma alternada, lo que puede proporcionar carga o hidrofobicidad en una o ambas caras.
 
 <div class="molstar-viewer">
   <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />

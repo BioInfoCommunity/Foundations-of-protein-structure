@@ -1,29 +1,29 @@
 ---
 layout: default
-title: 'Protein dynamics and flexibility'
+title: 'Dinámica y flexibilidad de proteínas'
 ---
 
-# Protein dynamics and flexibility
+# Dinámica y flexibilidad de las proteínas
 
-Static structures, while invaluable, present a fundamentally incomplete picture of proteins. Proteins are not rigid statues but dynamic entities in constant motion. This motion spans multiple timescales and is not random noise but rather functionally important, enabling proteins to sample different conformations, bind partners, and catalyze reactions.
+Las estructuras estáticas, aunque invaluables, presentan una imagen fundamentalmente incompleta de las proteínas. Las proteínas no son estatuas rígidas, sino entidades dinámicas en constante movimiento. Este movimiento abarca múltiples escalas de tiempo y no es ruido aleatorio, sino más bien funcionalmente importante, permitiendo a las proteínas muestrear diferentes conformaciones, unirse a socios y catalizar reacciones.
 
-## **Protein motion**
+## **Movimiento proteico**
 
-Protein flexibility is a natural consequence of the weak forces that hold tertiary structure together. Because the energies of these interactions are comparable to the kinetic energy available at physiological temperatures, proteins are inherently dynamic on multiple timescales.
+La flexibilidad proteica es una consecuencia natural de las débiles fuerzas que mantienen unida la estructura terciaria. Debido a que las energías de estas interacciones son comparables a la energía cinética disponible a temperaturas fisiológicas, las proteínas son inherentemente dinámicas en múltiples escalas de tiempo.
 
-On very short timescales (picoseconds to nanoseconds), side chains and even backbone atoms undergo rapid fluctuations, small wiggles and oscillations around their average positions.
+En escalas de tiempo muy cortas (picosegundos a nanosegundos), las cadenas laterales e incluso los átomos del esqueleto experimentan fluctuaciones rápidas, pequeños temblores y oscilaciones alrededor de sus posiciones promedio.
 
-On longer timescales (microseconds to seconds), many proteins undergo concerted, large-scale rearrangements, often involving entire domains moving relative to one another. These transitions between stable (or semi-stable) conformational states must cross higher energy barriers and therefore occur more slowly. This larger-scale flexibility underlies most biological “switches” and molecular motors and is typically triggered by the binding of another molecule.
+En escalas de tiempo más largas (microsegundos a segundos), muchas proteínas experimentan reorganizaciones concertadas a gran escala, a menudo involucrando el movimiento de dominios enteros entre sí. Estas transiciones entre estados conformacionales estables (o semiestables) deben cruzar barreras de energía más altas y, por lo tanto, ocurren más lentamente. Esta flexibilidad a gran escala subyace a la mayoría de los “interruptores” biológicos y motores moleculares y normalmente se activa mediante la unión de otra molécula.
 
-## **Functional consequences of flexibility**
+## **Consecuencias funcionales de la flexibilidad**
 
-Perhaps the most common ligand-induced change is the “lid-like” movement of a loop to cover a binding site. Many enzymes have an active site cleft with a flexible loop poised above it. When the lid is open, substrate can enter. Once a substrate is bound, the loop closes over it, a rigid-body rotation on two flexible hinges. This closure serves multiple functions:
+Quizás el cambio inducido por el ligando más común sea el movimiento de tipo “tapa” de un bucle para cubrir un sitio de unión. Muchas enzimas tienen una hendidura del sitio activo con un bucle flexible posicionado encima. Cuando la tapa está abierta, el sustrato puede entrar. Una vez que un sustrato está unido, el bucle se cierra sobre él, una rotación de cuerpo rígido sobre dos bisagras flexibles. Este cierre sirve para múltiples funciones:
 
-* Prevents premature product release
-* Isolates the chemical reaction from the surrounding water (crucial for many catalytic mechanisms)
-* Stabilises the bound substrate through additional contacts
+* Previene la liberación prematura del producto
+* Aísla la reacción química del agua circundante (crucial para muchos mecanismos catalíticos)
+* Estabiliza el sustrato unido a través de contactos adicionales
 
-These mobile loops act as functional gates, controlling access to active sites and coordinating the catalytic cycle.
+Estos bucles móviles actúan como puertas funcionales, controlando el acceso a los sitios activos y coordinando el ciclo catalítico.
 
 <div class="molstar-viewer">
     <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />

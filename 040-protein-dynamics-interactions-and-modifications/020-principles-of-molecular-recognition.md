@@ -1,38 +1,38 @@
 ---
 layout: default
-title: 'Principles of molecular recognition'
+title: 'Principios del reconocimiento molecular'
 ---
 
-# Principles of molecular recognition
+# Principios del reconocimiento molecular
 
-The function of most proteins is realised through their interactions with other molecules. Whether signaling a cell to divide, transporting an ion across a membrane, or catalysing a metabolic reaction, the process begins with a physical encounter between two surfaces, the binding interface.
+La función de la mayoría de las proteínas se realiza a través de sus interacciones con otras moléculas. Ya sea señalando a una célula para que se divida, transportando un ion a través de una membrana o catalizando una reacción metabólica, el proceso comienza con un encuentro físico entre dos superficies, la interfaz de unión.
 
-To understand how these interactions drive biological processes, we must examine the principles of complementarity, the thermodynamics of weak interactions, and the chemical nature of the surfaces involved.
+Para comprender cómo estas interacciones impulsan los procesos biológicos, debemos examinar los principios de complementariedad, la termodinámica de las interacciones débiles y la naturaleza química de las superficies involucradas.
 
-The “fit” between a protein and its binding partner, whether that partner is a small molecule (ligand) or another macromolecule, is governed by complementarity. This concept extends far beyond simple geometric shapes. True complementarity exists when:
+El “encaje” entre una proteína y su pareja de unión, ya sea esa pareja una molécula pequeña (ligando) o una macromolécula, está gobernado por la complementariedad. Este concepto se extiende mucho más allá de las simples formas geométricas. La verdadera complementariedad existe cuando:
 
-* Geometric complementarity means the physical contours of the binding surfaces allow them to approach closely, with protrusions on one surface fitting into depressions on the other.
-* Chemical matching: Hydrogen-bond donors on one surface are positioned opposite acceptors on the other; nonpolar groups align with other nonpolar groups; and positive charges are paired with negative charges.
+* La complementariedad geométrica significa que los contornos físicos de las superficies de unión les permiten acercarse estrechamente, con protrusiones en una superficie que encajan en depresiones en la otra.
+* La concordancia química: los donantes de enlaces de hidrógeno en una superficie se posicionan frente a los aceptores en la otra; los grupos no polares se alinean con otros grupos no polares; y las cargas positivas se emparejan con las cargas negativas.
 
-Complementarity is necessary because an intermolecular interface is composed of many weak interactions. Any single hydrogen bond or van der Waals interaction is transient at body temperature. However, because free energies are additive, tight binding can be achieved through a large number of weak interactions. The strength of binding is maximised when contact surfaces fit closely together, ensuring that:
+La complementariedad es necesaria porque una interfaz intermolecular está compuesta por muchas interacciones débiles. Cualquier enlace de hidrógeno o interacción de van der Waals es transitorio a la temperatura corporal. Sin embargo, debido a que las energías libres son aditivas, se puede lograr una unión estrecha a través de un gran número de interacciones débiles. La fuerza de la unión se maximiza cuando las superficies de contacto encajan estrechamente, asegurando que:
 
-* All possible van der Waals contacts are made
-* hydrogen-bond donors and acceptors at the interface between the two molecules pair with each other instead of making hydrogen bonds to water
-* The combined energy of multiple weak interactions overcomes the entropic cost of bringing two molecules together
+* Se realizan todos los posibles contactos de van der Waals
+* los donantes y aceptores de enlaces de hidrógeno en la interfaz entre las dos moléculas se emparejan entre sí en lugar de formar enlaces de hidrógeno con el agua
+* La energía combinada de múltiples interacciones débiles supera el costo entrópico de unir dos moléculas
 
-Complementarity ensures that a protein “recognises” its specific partner amidst a crowded cellular environment of thousands of other molecules.
+La complementariedad asegura que una proteína “reconozca” a su pareja específica en medio de un entorno celular abarrotado de miles de otras moléculas.
 
-## **Specificity vs Affinity**
+## **Especificidad vs. Afinidad**
 
-Although related, specificity and affinity are distinct properties that are often confused.
+Aunque relacionadas, la especificidad y la afinidad son propiedades distintas que a menudo se confunden.
 
-* Specificity is about what a protein binds, its ability to discriminate between similar molecules
-* Affinity is the strength of a protein’s interaction with its partner.
+* La especificidad se refiere a lo que una proteína une, su capacidad para discriminar entre moléculas similares.
+* La afinidad es la fuerza de la interacción de una proteína con su pareja.
 
-Importantly, specificity does not necessarily mean a protein binds tightly. Proteins may discriminate between two ligands perfectly (high specificity) but still release the bound molecules (this is called moderate affinity). Many proteins rely on a balance of specificity and affinity to function; examples include many enzymes and signalling proteins that need to bind tightly enough to be selective and weak enough to allow reversibility. A protein can exhibit high specificity without high affinity.
+Es importante destacar que la especificidad no necesariamente significa que una proteína se una con fuerza. Las proteínas pueden discriminar perfectamente entre dos ligandos (alta especificidad) pero aún así liberar las moléculas unidas (esto se llama afinidad moderada). Muchas proteínas dependen de un equilibrio entre especificidad y afinidad para funcionar; ejemplos de esto incluyen muchas enzimas y proteínas de señalización que necesitan unirse con la suficiente fuerza para ser selectivas y lo suficientemente débiles para permitir la reversibilidad. Una proteína puede exhibir alta especificidad sin alta afinidad.
 
-### **Affinity**
+### **Afinidad**
 
-Affinity describes the total strength of an interaction, the sum of all weak non-covalent forces holding two molecules together. We quantify this using the dissociation constant (Kd): a lower Kd indicates a tighter (higher affinity) interaction. Biological interactions span an enormous range, from millimolar (weak) to femtomolar (extremely tight).
+La afinidad describe la fuerza total de una interacción, la suma de todas las fuerzas no covalentes débiles que mantienen unidas a dos moléculas. Cuantificamos esto utilizando la constante de disociación (Kd): un Kd más bajo indica una interacción más estrecha (mayor afinidad). Las interacciones biológicas abarcan un rango enorme, desde milimolar (débil) hasta femtomolar (extremadamente fuerte).
 
-Interestingly, biological systems are often composed of complexes with moderate affinity (micromolar to nanomolar). This allows for regulation and turnover. Too tight binding can inhibit dynamic control and affect signaling, transport and enzyme catalysis. For drugs, affinity has practical consequences. A drug with low affinity would need to be used at higher concentrations, increasing the risk of off-target effects on other protein systems.
+Interesantemente, los sistemas biológicos a menudo están compuestos por complejos con afinidad moderada (micromolar a nanomolar). Esto permite la regulación y el recambio. Una unión demasiado fuerte puede inhibir el control dinámico y afectar la señalización, el transporte y la catálisis enzimática. Para los fármacos, la afinidad tiene consecuencias prácticas. Un fármaco con baja afinidad necesitaría usarse a concentraciones más altas, lo que aumentaría el riesgo de efectos no deseados en otros sistemas proteicos.

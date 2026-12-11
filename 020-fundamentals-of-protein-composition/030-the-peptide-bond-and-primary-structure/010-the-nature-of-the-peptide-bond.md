@@ -1,16 +1,16 @@
 ---
 layout: default
-title: 'The nature of the peptide bond'
+title: 'La naturaleza del enlace peptídico'
 ---
 
-# The nature of the peptide bond
+# La naturaleza del enlace peptídico
 
-Although the peptide bond itself is rigid due to partial double-bond character within the amide plane, the polypeptide backbone contains two additional bonds that are free to rotate. These rotations give rise to torsion (dihedral) angles that define the overall conformation of the protein backbone:
+Aunque el enlace peptídico en sí es rígido debido al carácter de doble enlace parcial dentro del plano amida, la cadena polipeptídica contiene dos enlaces adicionales que son libres para rotar. Estas rotaciones dan lugar a ángulos de torsión (diedros) que definen la conformación general de la cadena principal de la proteína:
 
-* The **φ (phi)** angle corresponds to rotation around the N-Cα bond at the start of each residue.
-* The **ψ (psi)** angle corresponds to rotation around the Cα-C bond at the end of each residue.
+* El ángulo **φ (fi)** corresponde a la rotación alrededor del enlace N-Cα al inicio de cada residuo.
+* El ángulo **ψ (psi)** corresponde a la rotación alrededor del enlace Cα-C al final de cada residuo.
 
-The trans form is the more favoured state because in this arrangement repulsion between non-bonded atoms connected to the Cα centre are minimised.
+La forma *trans* es el estado más favorecido porque en esta disposición se minimiza la repulsión entre átomos no enlazados conectados al centro Cα.
 
 <div style="max-width: 550px; margin: 0 auto; text-align: center;">
   <img loading="lazy" decoding="async" src="https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/wp-content/uploads/sites/311/2026/02/image-21-449x1024.png"
@@ -19,4 +19,4 @@ The trans form is the more favoured state because in this arrangement repulsion 
        height="350"
        style="display: block; margin-left: auto; margin-right: auto;">
 </div>
-<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">This schematic illustrates a segment of a protein backbone, emphasising the stereochemical constraints and degrees of freedom. The peptide planes (shaded gray areas) depict the rigid, planar units formed by the partial double-bond character of the peptide bond (C-N). Backbone flexibility is primarily determined by rotation around the alpha-carbon (Cα) bonds, defined by the torsion angles phi (φ ) (rotation around the N-Cα bond) and psi (ψ) (rotation around the Cα-C bond). Side-chain groups are denoted by R.</figcaption>
+<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Este esquema ilustra un segmento de la cadena principal de una proteína, enfatizando las restricciones estereoquímicas y los grados de libertad. Los planos peptídicos (áreas sombreadas en gris) representan las unidades rígidas y planas formadas por el carácter de doble enlace parcial del enlace peptídico (C-N). La flexibilidad de la cadena principal está determinada principalmente por la rotación alrededor de los enlaces del carbono alfa (Cα), definidos por los ángulos de torsión fi (φ) (rotación alrededor del enlace N-Cα) y psi (ψ) (rotación alrededor del enlace Cα-C). Los grupos de cadena lateral se denotan por R.</figcaption>

@@ -1,23 +1,23 @@
 ---
 layout: default
-title: 'Structural motifs, domains, and folds'
+title: 'Motivos estructurales, dominios y pliegues'
 ---
 
-# Structural motifs, domains, and folds
+# Motivos estructurales, dominios y pliegues
 
-Understanding tertiary structure requires understanding domains, the fundamental building blocks that bridge the gap between individual secondary structures and complete proteins. At first glance, the folding process might seem capable of generating an almost infinite variety of shapes. However, protein structures are not random. Instead, evolution has repeatedly converged on a limited (albeit large) set of recurring architectural solutions that appear across diverse proteins and organisms.
+Para entender la estructura terciaria, es necesario comprender los dominios, los bloques de construcción fundamentales que hacen la conexión entre las estructuras secundarias individuales y las proteínas completas. A primera vista, el proceso de plegamiento podría parecer capaz de generar una variedad casi infinita de formas. Sin embargo, las estructuras de las proteínas no son aleatorias. En cambio, la evolución ha convergido repetidamente en un conjunto limitado (aunque grande) de soluciones arquitectónicas recurrentes que aparecen en diversas proteínas y organismos.
 
-Simple combinations of a few secondary structure elements with a specific geometric arrangement have been found to occur frequently in protein structures.
+Combinaciones simples de unos pocos elementos de estructura secundaria con un arreglo geométrico específico se han encontrado con frecuencia en las estructuras de las proteínas.
 
-## **Motifs (supersecondary structure)**
+## **Motivos (estructura supersecundaria)**
 
-The smallest of these recurring units is called a structural motif, or a supersecondary structure. These are short, recognisable combinations of secondary structure elements that appear repeatedly in unrelated proteins. Some of these motifs can be associated with a particular function, such as DNA binding; others have no specific independent biological function but are part of larger structural and functional assemblies.
+La unidad recurrente más pequeña se llama motivo estructural, o estructura supersecundaria. Estos son combinaciones cortas y reconocibles de elementos de estructura secundaria que aparecen repetidamente en proteínas no relacionadas. Algunos de estos motivos pueden estar asociados con una función particular, como la unión al ADN; otros no tienen una función biológica independiente específica, pero forman parte de ensamblajes estructurales y funcionales más grandes.
 
-Motifs often provide a stable local arrangement that can be reused as a building block within larger domains. Examples:
+Los motivos a menudo proporcionan un arreglo local estable que se puede reutilizar como un bloque de construcción dentro de dominios más grandes. Ejemplos:
 
-* **β-hairpin:** where two β-strands are connected by a short turn.
-* **Helix-turn-helix:** where two α-helices are linked by a flexible loop.
-* **Greek Key:** a specific topology of four antiparallel β-strands.
+* **Horquilla β:** donde dos hebras β están conectadas por un giro corto.
+* **Hélice-giro-hélice:** donde dos α-hélices están unidas por un bucle flexible.
+* **Llave Griega:** una topología específica de cuatro hebras β antiparalelas.
 
 <div class="molstar-viewer">
     <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />
@@ -1244,15 +1244,15 @@ Motifs often provide a stable local arrangement that can be reused as a building
     </script>
 </div>
 
-## **Domains: modular functional units**
+## **Dominios: unidades funcionales modulares**
 
-When these motifs assemble into a compact region, they form a domain. A protein domain is a compact, globular unit that contains its own hydrophobic core and can fold independently of the rest of the protein. Many proteins are built modularly from two or more domains fused together, with each domain performing a distinct biochemical task. Domains may be linked together by a small linker or large disordered regions.
+Cuando estos motivos se ensamblan en una región compacta, forman un dominio. Un dominio proteico es una unidad globular y compacta que contiene su propio núcleo hidrofóbico y puede plegarse independientemente del resto de la proteína. Muchas proteínas están construidas de forma modular a partir de dos o más dominios fusionados, con cada dominio realizando una tarea bioquímica distinta. Los dominios pueden estar unidos por un pequeño conector o grandes regiones desordenadas.
 
-Domain architecture varies widely. Single-domain proteins, such as ubiquitin and lysozyme, are compact, globular structures in which the entire protein folds as a single unit. Multi-domain proteins are more common, especially in eukaryotes.
+La arquitectura de los dominios varía ampliamente. Las proteínas de un solo dominio, como la ubiquitina y la lisozima, son estructuras compactas y globulares en las que toda la proteína se pliega como una sola unidad. Las proteínas multidominio son más comunes, especialmente en eucariotas.
 
-Domains are modular and can be mixed and matched during evolution to create proteins with novel functions. This process, known as domain shuffling, involves duplicating and recombining domain-encoding gene segments.
+Los dominios son modulares y pueden mezclarse y combinarse durante la evolución para crear proteínas con funciones novedosas. Este proceso, conocido como *shuffling* de dominios, implica la duplicación y recombinación de segmentos de genes que codifican dominios.
 
-Most domains consist of a continuous stretch of amino acid sequence: residues 1-100 might comprise domain 1, while residues 101-250 form domain 2. However, some domains are discontinuous. In these cases, the sequence of one domain is interrupted by the insertion of another domain, which is then resumed. In three-dimensional space, these interrupted segments come together to form a coherent structural unit.
+La mayoría de los dominios consisten en un tramo continuo de secuencia de aminoácidos: los residuos 1-100 podrían comprender el dominio 1, mientras que los residuos 101-250 forman el dominio 2. Sin embargo, algunos dominios son discontinuos. En estos casos, la secuencia de un dominio se interrumpe por la inserción de otro dominio, que luego se reanuda. En el espacio tridimensional, estos segmentos interrumpidos se unen para formar una unidad estructural coherente.
 
 <div class="molstar-viewer">
     <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />
@@ -4122,15 +4122,15 @@ Most domains consist of a continuous stretch of amino acid sequence: residues 1-
     </script>
 </div>
 
-A critical principle is that protein structure is significantly more conserved than protein sequence over evolutionary time. Protein evolution selects sequences which maintain the structure of a domain required to support its function. As a result, many protein domains form closely related structures.
+Un principio crítico es que la estructura de una proteína está significativamente más conservada que su secuencia a lo largo del tiempo evolutivo. La evolución de las proteínas selecciona secuencias que mantienen la estructura de un dominio requerido para soportar su función. Como resultado, muchos dominios proteicos forman estructuras estrechamente relacionadas.
 
-Identifying domain boundaries, determining where one domain ends and another begins, can be approached from both sequence and structure. In amino acid sequences, domains are often separated by low-complexity linker regions that are enriched in glycine, proline, and charged residues. These linkers provide flexibility, allowing domains to move semi-independently. In three-dimensional structures, domain boundaries are usually evident as gaps or clefts between distinct regions, each with its own buried hydrophobic core.
+Identificar los límites de los dominios, determinar dónde termina un dominio y comienza otro, se puede abordar tanto desde la secuencia como desde la estructura. En las secuencias de aminoácidos, los dominios a menudo están separados por regiones enlazadoras de baja complejidad que están enriquecidas en glicina, prolina y residuos cargados. Estos enlazadores proporcionan flexibilidad, permitiendo que los dominios se muevan semi-independientemente. En las estructuras tridimensionales, los límites de los dominios suelen ser evidentes como huecos o hendiduras entre regiones distintas, cada una con su propio núcleo hidrofóbico enterrado.
 
-Another helpful description of proteins is the high-level organisation of their domains, known as a protein **Fold**.
+Otra descripción útil de las proteínas es la organización de alto nivel de sus dominios, conocida como un **Plegamiento** proteico (protein **Fold**).
 
-It is useful to group domain folds into three broad classes, based on the predominant secondary structure elements contained within them:
+Es útil agrupar los plegamientos de dominio en tres clases amplias, basadas en los elementos de estructura secundaria predominantes que contienen:
 
-* All-α domains: These domains have a core built exclusively of α-helices. Many of these folds are small and form simple bundles where helices run in an up-and-down fashion.
+* Dominios totalmente-α: Estos dominios tienen un núcleo construido exclusivamente de α-hélices. Muchos de estos plegamientos son pequeños y forman haces simples donde las hélices se ejecutan de una manera ascendente y descendente.
 
 <div class="molstar-viewer">
     <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />
@@ -5626,7 +5626,7 @@ It is useful to group domain folds into three broad classes, based on the predom
     </script>
 </div>
 
-* All-β domains: Characterised by a core composed of β-sheets, often with two sheets packed against each other. Recurring motifs, such as the Greek key motif, are frequently identified in this class.
+* Dominios todo-β: Caracterizados por un núcleo compuesto por láminas β, a menudo con dos láminas empaquetadas entre sí. Los motivos recurrentes, como el motivo llave griega, se identifican frecuentemente en esta clase.
 
 <div class="molstar-viewer">
     <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />
@@ -7015,7 +7015,7 @@ It is useful to group domain folds into three broad classes, based on the predom
     </script>
 </div>
 
-* α/β domains: Formed from a combination of β-α-β motifs, these domains predominantly feature a parallel β-sheet surrounded by amphipathic α-helices. Their secondary structures are typically arranged in layers or barrels.
+* Dominios α/β: Formados a partir de una combinación de motivos β-α-β, estos dominios presentan predominantemente una lámina β paralela rodeada por hélices α anfipáticas. Sus estructuras secundarias típicamente se disponen en capas o barriles.
 
 <div class="molstar-viewer">
     <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />
@@ -8412,7 +8412,7 @@ It is useful to group domain folds into three broad classes, based on the predom
     </script>
 </div>
 
-Domain structure is often tightly coupled to protein function through the constrained evolution of functional motifs. However, some ancient proteins have maintained stable global structure while evolving highly divergent functional roles mediated by local structural diversity.
+La estructura de dominio a menudo está estrechamente acoplada a la función proteica a través de la evolución restringida de motivos funcionales. Sin embargo, algunas proteínas antiguas han mantenido una estructura global estable mientras evolucionan roles funcionales altamente divergentes mediados por la diversidad estructural local.
 
 <div class="molstar-viewer">
     <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />

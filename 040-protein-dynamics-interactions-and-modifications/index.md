@@ -1,17 +1,17 @@
 ---
 layout: default
-title: 'Protein dynamics, interactions, and modifications'
+title: 'Dinámica, interacciones y modificaciones de proteínas'
 ---
 
-# Protein dynamics, interactions, and modifications
+# Dinámica, interacciones y modificaciones de las proteínas
 
-Previously, we explored how individual proteins fold into stable three-dimensional structures composed of domains built from secondary structural elements. However, understanding the structure of an isolated protein is only the beginning. Biological function emerges not from static structures but from dynamic interactions—proteins binding to other proteins, recognising specific DNA sequences, catalysing chemical reactions on small molecule substrates, and undergoing conformational changes in response to cellular signals.
+Anteriormente, exploramos cómo las proteínas individuales se pliegan en estructuras tridimensionales estables compuestas por dominios construidos a partir de elementos estructurales secundarios. Sin embargo, comprender la estructura de una proteína aislada es solo el comienzo. La función biológica emerge no de estructuras estáticas sino de interacciones dinámicas: proteínas que se unen a otras proteínas, reconocen secuencias específicas de ADN, catalizan reacciones químicas sobre sustratos de moléculas pequeñas y sufren cambios conformacionales en respuesta a señales celulares.
 
-This section explores how proteins function in their native context: the crowded, dynamic environment of the cell. We will examine quaternary structure, the assembly of multiple polypeptide chains into functional complexes.
+Esta sección explora cómo las proteínas funcionan en su contexto nativo: el entorno dinámico y abarrotado de la célula. Examinaremos la estructura cuaternaria, el ensamblaje de múltiples cadenas polipeptídicas en complejos funcionales.
 
-By the end of this section, you will be able to:
+Al final de esta sección, tú podrás:
 
-* Explain the principle of molecular complementarity in protein–protein and protein–ligand interactions.
-* Define quaternary structure and distinguish it from tertiary structure.
-* Distinguish between affinity and specificity in molecular binding.
-* Describe the functional importance of protein flexibility across different timescales.
+* Explicar el principio de complementariedad molecular en las interacciones proteína-proteína y proteína-ligando.
+* Definir la estructura cuaternaria y distinguirla de la estructura terciaria.
+* Distinguir entre afinidad y especificidad en la unión molecular.
+* Describir la importancia funcional de la flexibilidad de las proteínas en diferentes escalas de tiempo.
