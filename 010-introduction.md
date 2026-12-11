@@ -1,18 +1,18 @@
 ---
 layout: default
-title: 'Introduction'
+title: 'Introducción'
 ---
 
-# Introduction
+# Introducción
 
-**Why does protein structure matter?** Proteins are the ‘working’ molecules of life. Almost everything that a cell does is carried out or controlled by proteins. It is helpful to think of them as molecular machines, not simply as nutrients.
+**¿Por qué importa la estructura de las proteínas?** Las proteínas son las moléculas ‘de trabajo’ de la vida. Casi todo lo que hace una célula se lleva a cabo o se controla mediante proteínas. Es útil pensar en ellas como máquinas moleculares, no simplemente como nutrientes.
 
-Protein structures matter because what a protein does is intrinsically linked to the shape of the protein, and how the protein arranges chemical groups in three dimensional space. If you change the shape of the protein, you often change or even inhibit its function.
+Las estructuras de las proteínas importan porque lo que hace una proteína está intrínsecamente ligado a la forma de la proteína y a cómo la proteína organiza los grupos químicos en el espacio tridimensional. Si cambias la forma de la proteína, a menudo cambias o incluso inhibes su función.
 
-For example:
+Por ejemplo:
 
-* Structural proteins such as actin and tubulin assemble into long filaments. These filaments give cells their shape and help them move.
-* Enzymes are proteins that speed up  chemical reactions. Their structure positions specific chemical groups in three-dimensional-space to facilitate a chemical reaction. Digestive enzymes such as trypsin, pepsin and amylase break food into small usable molecules.
-* Many hormones are proteins. Their three-dimensional shape allows them to bind precisely to receptor (also proteins) triggering signals that control communication between cells
-* Transport proteins carry important molecules needed for life. Haemoglobin, for example, has pockets perfectly shaped to bind oxygen in the lungs and release it in tissues where oxygen is needed.
-* Antibodies are proteins that recognise foreign molecules. Their specific shapes allow them to bind tightly to invaders, helping the immune system detect infection.
+* Las proteínas estructurales como la actina y la tubulina se ensamblan en filamentos largos. Estos filamentos dan forma a las células y les ayudan a moverse.
+* Las enzimas son proteínas que aceleran las reacciones químicas. Su estructura posiciona grupos químicos específicos en el espacio tridimensional para facilitar una reacción química. Las enzimas digestivas como la tripsina, la pepsina y la amilasa descomponen los alimentos en moléculas pequeñas utilizables.
+* Muchas hormonas son proteínas. Su forma tridimensional les permite unirse con precisión a receptores (también proteínas) desencadenando señales que controlan la comunicación entre células.
+* Las proteínas de transporte llevan moléculas importantes necesarias para la vida. La hemoglobina, por ejemplo, tiene cavidades perfectamente formadas para unirse al oxígeno en los pulmones y liberarlo en los tejidos donde se necesita oxígeno.
+* Los anticuerpos son proteínas que reconocen moléculas extrañas. Sus formas específicas les permiten unirse firmemente a los invasores, ayudando al sistema inmunitario a detectar infecciones.

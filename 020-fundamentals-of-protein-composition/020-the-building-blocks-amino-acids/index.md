@@ -1,24 +1,24 @@
 ---
 layout: default
-title: 'The Building Blocks: Amino Acids'
+title: 'Los componentes básicos: aminoácidos'
 ---
 
-# The Building Blocks: Amino Acids
+# Los Bloques de Construcción: Aminoácidos
 
-As mentioned, proteins are extraordinarily diverse molecules, built from a conserved set of 20 standard amino acids. For this section, it is important to remember that amino acids are physical objects that occupy real space (albeit space we can’t see).
+Como se mencionó, las proteínas son moléculas extraordinariamente diversas, construidas a partir de un conjunto conservado de 20 aminoácidos estándar. Para esta sección, es importante recordar que los aminoácidos son objetos físicos que ocupan un espacio real (aunque un espacio que no podemos ver).
 
-Understanding amino acids is therefore essential for understanding how proteins fold, how they function, and how changes in sequence can alter biological behaviour. In proteins, amino acids are linked together into long polypeptide chains. Once incorporated into a chain, an amino acid can also be referred to as a **residue**.
+Comprender los aminoácidos es, por lo tanto, esencial para comprender cómo se pliegan las proteínas, cómo funcionan y cómo los cambios en la secuencia pueden alterar el comportamiento biológico. En las proteínas, los aminoácidos se unen para formar largas cadenas polipeptídicas. Una vez incorporado en una cadena, un aminoácido también puede denominarse **residuo**.
 
-Each individual amino acid has both conserved features shared by all amino acids and unique chemical properties that influence protein structure and function.
+Cada aminoácido individual tiene características conservadas compartidas por todos los aminoácidos y propiedades químicas únicas que influyen en la estructura y función de la proteína.
 
-## **General structure**
+## **Estructura general**
 
-While the 20 amino acids have different properties, they all share a common chemical framework. Each amino acid has a common core structure that consists of a central carbon, C𝞪 (the alpha carbon). Attached to this central atom are four distinct groups:
+Aunque los 20 aminoácidos tienen diferentes propiedades, todos comparten un marco químico común. Cada aminoácido tiene una estructura central común que consiste en un carbono central, C𝞪 (el carbono alfa). Unido a este átomo central hay cuatro grupos distintos:
 
-1. An amino group (-NH<sub>2</sub>, or -NH<sub>3</sub><sup>+</sup> under physiologicalpH).
-2. A carboxyl acid group (-COOH, or -COO<sup>–</sup> under physiological conditions).
-3. A hydrogen (H) atom.
-4. A variable side chain, also denoted as the R-group.
+1. Un grupo amino (-NH<sub>2</sub>, o -NH<sub>3</sub><sup>+</sup> en pH fisiológico).
+2. Un grupo ácido carboxílico (-COOH, o -COO<sup>–</sup> en condiciones fisiológicas).
+3. Un átomo de hidrógeno (H).
+4. Una cadena lateral variable, también denominada grupo R.
 
 <div style="max-width: 850px; margin: 0 auto; text-align: center;">
   <img loading="lazy" decoding="async" src="https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/wp-content/uploads/sites/311/2026/02/image-22.png"
@@ -27,30 +27,30 @@ While the 20 amino acids have different properties, they all share a common chem
        height="700"
        style="display: block; margin-left: auto; margin-right: auto;">
 </div>
-<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">The central 𝞪-carbon is bonded to an amino group, a carboxyl group, a hydrogen atom, and a variable side chain (R).</figcaption>
+<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">El carbono 𝞪 central está unido a un grupo amino, un grupo carboxílico, un átomo de hidrógeno y una cadena lateral variable (R).</figcaption>
 
-The amino and carboxyl groups, along with the Cα, form the “**backbone**” of the protein. This backbone is a repeating, universal scaffold that runs the length of the protein, while the R-groups project outward like branches on a tree. It is the specific chemistry of these R-groups that gives each amino acid its diversity and ultimately determines how the protein will fold.
+Los grupos amino y carboxílico, junto con el Cα, forman el "**esqueleto**" de la proteína. Este esqueleto es un andamio repetitivo y universal que recorre toda la longitud de la proteína, mientras que los grupos R se proyectan hacia afuera como ramas de un árbol. Es la química específica de estos grupos R la que le da a cada aminoácido su diversidad y, en última instancia, determina cómo se plegará la proteína.
 
-## **Amino acid nomenclature and chirality**
+## **Nomenclatura y quiralidad de los aminoácidos**
 
-Amino acids are commonly represented in one of two ways:
+Los aminoácidos se representan comúnmente de una de dos maneras:
 
-* **Three-letter abbreviations** (such as Ala for alanine, or Gly for glycine), or
-* **Single letter codes** (A or G).
+* **Abreviaturas de tres letras** (como Ala para alanina o Gly para glicina), o
+* **Códigos de una sola letra** (A o G).
 
-These shorthand systems allow long protein sequences to be written, read, and analysed more efficiently. For example, the sequence of a small protein might be written as:
+Estos sistemas abreviados permiten escribir, leer y analizar secuencias de proteínas largas de manera más eficiente. Por ejemplo, la secuencia de una proteína pequeña podría escribirse como:
 
 MKTIIALSYIFCLVFA…
 
-or
+o
 
 Met-Lys-Thr-Ile-Ile-Ala-Leu-Ser-Tyr-Ile-Phe-Cys-Leu-Val-Phe-Ala…
 
-You will encounter both systems in the literature and databases. The single-letter code is more compact and thus preferred for long sequences, while the three-letter code is often clearer when discussing specific residues in detail.
+Te encontrarás con ambos sistemas en la literatura y en las bases de datos. El código de una sola letra es más compacto y, por lo tanto, preferido para secuencias largas, mientras que el código de tres letras a menudo es más claro al discutir residuos específicos en detalle.
 
-As a side note, with the exception of glycine (whose side chain is a simple Hydrogen), all amino acids are chiral molecules, meaning they exist as non-superimposable mirror images, much like a left and right hand. Biological proteins are built exclusively from L-amino acids, which all share the same stereochemical arrangement at the Cα. This uniform “handedness” is not arbitrary; it ensures that protein chains fold in a consistent and predictable way.
+Como nota al margen, con la excepción de la glicina (cuya cadena lateral es un simple hidrógeno), todos los aminoácidos son moléculas quirales, lo que significa que existen como imágenes especulares no superponibles, como una mano izquierda y una derecha. Las proteínas biológicas están construidas exclusivamente a partir de L-aminoácidos, que todos comparten el mismo arreglo estereoquímico en el Cα. Esta uniformidad de la "lateralidad" no es arbitraria; asegura que las cadenas de proteínas se plieguen de una manera consistente y predecible.
 
-One consequence is that many common protein features also have a preferred handedness; for example, α-helices in natural proteins are mostly right-handed.
+Una consecuencia es que muchas características proteicas comunes también tienen una quiralidad preferida; por ejemplo, las α-hélices en las proteínas naturales son mayormente dextróginas.
 
 <div style="max-width: 850px; margin: 0 auto; text-align: center;">
   <img loading="lazy" decoding="async" src="https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/wp-content/uploads/sites/311/2026/02/image-23.png"
@@ -59,4 +59,4 @@ One consequence is that many common protein features also have a preferred hande
        height="700"
        style="display: block; margin-left: auto; margin-right: auto;">
 </div>
-<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">L- and D-forms of a chiral amino acid. Schematic representation of the two non-superimposable mirror images of Alanine. The L- and D-forms differ in their three-dimensional arrangement around the Cα but share identical chemical composition.</figcaption>
+<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Formas L- y D- de un aminoácido quiral. Representación esquemática de las dos imágenes especulares no superponibles de la Alanina. Las formas L- y D- difieren en su disposición tridimensional alrededor del Cα pero comparten la misma composición química.</figcaption>

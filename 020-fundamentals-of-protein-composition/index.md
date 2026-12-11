@@ -1,16 +1,16 @@
 ---
 layout: default
-title: 'Fundamentals of protein composition'
+title: 'Fundamentos de la composición de proteínas'
 ---
 
-# Fundamentals of protein composition
+# Fundamentos de la composición de las proteínas
 
-Proteins perform most of the work inside cells. In this section, we focus on how their three-dimensional structure arises from genetic information and why their structure is central to their function.
+Las proteínas realizan la mayor parte del trabajo dentro de las células. En esta sección, nos centraremos en cómo su estructura tridimensional surge de la información genética y por qué su estructura es central para su función.
 
-Proteins achieve their functional diversity by interacting with a wide range of biological partners, including other proteins, nucleic acids such as DNA and RNA, lipids, and small molecules. In this module, we will explore the fundamentals of protein structure with a particular focus on the 3D shape that a functional protein adopts.
+Las proteínas logran su diversidad funcional interactuando con una amplia gama de socios biológicos, incluyendo otras proteínas, ácidos nucleicos como el ADN y el ARN, lípidos y pequeñas moléculas. En este módulo, exploraremos los fundamentos de la estructura de las proteínas con un enfoque particular en la forma 3D que adopta una proteína funcional.
 
-By the end of this section, you will be able to:
+Al final de esta sección, tú podrás:
 
-* Describe how information flows from DNA to RNA to protein, and how this determines protein structure and function.
-* Describe and compare the chemical properties of amino acid side chains and examine how these properties influence protein folding.
-* Explain how peptide bonds are formed and differentiate between rigid and flexible components of the polypeptide backbone.
+* Describir cómo la información fluye del ADN al ARN a la proteína, y cómo esto determina la estructura y función de la proteína.
+* Describir y comparar las propiedades químicas de las cadenas laterales de los aminoácidos y examinar cómo estas propiedades influyen en el plegamiento de las proteínas.
+* Explicar cómo se forman los enlaces peptídicos y diferenciar entre los componentes rígidos y flexibles de la cadena principal del polipéptido.

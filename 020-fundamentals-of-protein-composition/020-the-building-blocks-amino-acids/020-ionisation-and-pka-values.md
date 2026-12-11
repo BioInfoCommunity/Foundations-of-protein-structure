@@ -1,28 +1,28 @@
 ---
 layout: default
-title: 'Ionisation and pKa values'
+title: 'Ionización y valores de pKa'
 ---
 
-# Ionisation and pKa values
+# Ionización y valores de pKa
 
-Many amino acid side chains can gain or lose protons (a process known as **ionisation**) meaning that the charge of an amino acid residue is dependent on the pH of its environment.
+Muchas cadenas laterales de aminoácidos pueden ganar o perder protones (un proceso conocido como **ionización**), lo que significa que la carga de un residuo de aminoácido depende del pH de su entorno.
 
-The **pKa of a side chain** is defined as the pH at which 50% of the side chain is protonated (has a hydrogen attached) and 50% is deprotonated (has lost a hydrogen). The relationship between pH and pKa determines whether a side chain is charged.
+El **pKa de una cadena lateral** se define como el pH al que el 50% de la cadena lateral está protonada (tiene un hidrógeno unido) y el 50% está desprotonada (ha perdido un hidrógeno). La relación entre el pH y el pKa determina si una cadena lateral está cargada.
 
-When the pH is lower than the pKa, the side chain is predominantly protonated, resulting in acidic residues being neutral and basic residues carrying a positive charge:
+Cuando el pH es inferior al pKa, la cadena lateral está predominantemente protonada, lo que resulta en que los residuos ácidos sean neutros y los residuos básicos tengan una carga positiva:
 
-**pH < pKa → protonated**
+**pH < pKa → protonada**
 
-(acids neutral, bases positively charged)
+(ácidos neutros, bases cargadas positivamente)
 
-When the pH is higher than the pKa, the side chain is predominantly deprotonated, resulting in acidic residues being negatively charged and basic residues being neutral:
+Cuando el pH es superior al pKa, la cadena lateral está predominantemente desprotonada, lo que resulta en que los residuos ácidos estén cargados negativamente y los residuos básicos sean neutros:
 
-**pH > pKa → deprotonated**
+**pH > pKa → desprotonada**
 
-(acids are negatively charged, bases are neutral)
+(ácidos cargados negativamente, bases neutras)
 
-Changes in ionisation state directly influence electrostatic interactions, hydrogen bonding, and the formation of salt bridges, all of which affect protein structure, stability and activity.
+Los cambios en el estado de ionización influyen directamente en las interacciones electrostáticas, los enlaces de hidrógeno y la formación de puentes salinos, todo lo cual afecta la estructura, la estabilidad y la actividad de las proteínas.
 
-Importantly, a residue’s effective pKa can shift depending on whether it is solvent-exposed or buried, and what charges sit nearby. A practical takeaway is: if a charged residue is buried or sits in an unusual environment, its behaviour may be atypical, and that can matter for activity, binding, and stability.
+Es importante tener en cuenta que el pKa efectivo de un residuo puede cambiar dependiendo de si está expuesto al disolvente o enterrado, y de qué cargas haya cerca. Una conclusión práctica es: si un residuo cargado está enterrado o se encuentra en un entorno inusual, su comportamiento puede ser atípico, y eso puede importar para la actividad, la unión y la estabilidad.
 
-At pH 7, the amino and carboxyl groups are charged, but over a pH range from 1 to 14 these groups exhibit a series of equilibria involving binding and dissociation of a proton. The binding and dissociation of a proton reflect the role of these groups as weak acids or weak bases. The acid–base behaviour of amino acids is important because it influences the eventual properties of proteins, enables methods of identification for different amino acids, and dictates their reactivity.
+A pH 7, los grupos amino y carboxilo están cargados, pero en un rango de pH de 1 a 14, estos grupos exhiben una serie de equilibrios que involucran la unión y la disociación de un protón. La unión y la disociación de un protón reflejan el papel de estos grupos como ácidos o bases débiles. El comportamiento ácido-base de los aminoácidos es importante porque influye en las propiedades finales de las proteínas, permite métodos de identificación para diferentes aminoácidos y dicta su reactividad.

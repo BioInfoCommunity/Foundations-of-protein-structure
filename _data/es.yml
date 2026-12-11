@@ -1,0 +1,52 @@
+course:
+  title: "Foundations of protein structure"
+  subtitle: "Principios de la arquitectura y función de las proteínas"
+  hero_kicker_text: "Tutorial en línea"
+  slug: "Foundations-of-protein-structure" # should match repo name for GitHub Pages and should be english for consistency across languages
+  image: "//trainingcontent.embl.org/sites/default/files/book-images/Screenshot%202026-02-26%20at%2015.19.41.png"
+  training_url: "https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/" # original course on EMBL-EBI Training, used by the "Back to EMBL-EBI Training" link
+  space_url: "https://www.bioinfotraining-community.org/spaces/alphafold/" # community space, linked next to the hero kicker
+  space_text: "AlphaFold y biología estructural"
+
+languages:
+  - code: en
+    name: English
+  - code: es
+    name: Español
+
+labels:
+  time_to_complete_text: "Tiempo de finalización"
+  time_to_complete_value: "3 horas"
+  difficulty_text: "Dificultad"
+  difficulty_value: ""
+  last_updated_text: "Última actualización"
+  last_updated_value: "Marzo de 2026"
+  written_by_text: "Escrito por"
+  written_by_name:
+    - name: "Kristina Gagalova"
+      profile_url: null
+      orcid: "https://orcid.org/0000-0002-5975-0805"
+    - name: "Michael Healy"
+      profile_url: null
+      orcid: "https://orcid.org/0000-0003-2924-9179"
+    - name: "Paulyna Gabriela Magana Gomez"
+      profile_url: null
+      orcid: "https://orcid.org/0009-0004-1524-2966"
+    - name: "Thomas Litfin"
+      profile_url: null
+      orcid: "https://orcid.org/0000-0002-4863-3865"
+    - name: "Ove Johan Ragnar Gustafsson"
+      profile_url: null
+      orcid: "https://orcid.org/0000-0002-2977-5032"
+    - name: "Kate Michie"
+      profile_url: null
+      orcid: "https://orcid.org/0000-0002-2133-2237"
+  translated_by_text: null
+  translated_by_name:
+    - name: null
+      profile_url: null
+      orcid: null
+  next: "Siguiente"
+  previous: "Anterior"
+  contents: "Contenido"
+  language: "Idioma"

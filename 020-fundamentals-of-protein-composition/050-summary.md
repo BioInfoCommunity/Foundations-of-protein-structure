@@ -1,16 +1,16 @@
 ---
 layout: default
-title: 'Summary'
+title: 'Resumen'
 ---
 
-# Summary
+# Resumen
 
-Proteins are the functional products of genetic information. The central dogma describes the directional flow from DNA to RNA to protein, but biological activity ultimately depends on how a polypeptide chain folds into a defined three-dimensional structure.
+Las proteínas son los productos funcionales de la información genética. El dogma central describe el flujo direccional desde el ADN al ARN y luego a la proteína, pero la actividad biológica depende en última instancia de cómo una cadena polipeptídica se pliega en una estructura tridimensional definida.
 
-The genetic code translates nucleotide information into an amino acid sequence. Its redundancy provides robustness, while codon usage bias influences expression efficiency across organisms. Although many mutations are tolerated, some substitutions alter chemical properties in ways that significantly impact structure and function.
+El código genético traduce la información de los nucleótidos en una secuencia de aminoácidos. Su redundancia proporciona robustez, mientras que el sesgo en el uso de codones influye en la eficiencia de la expresión en diferentes organismos. Aunque muchas mutaciones son toleradas, algunas sustituciones alteran las propiedades químicas de maneras que impactan significativamente la estructura y la función.
 
-All proteins are built from 20 standard amino acids. Each shares a common backbone architecture but differs in its side chain chemistry.
+Todas las proteínas están construidas a partir de 20 aminoácidos estándar. Cada uno comparte una arquitectura de cadena principal común, pero difiere en su química de cadena lateral.
 
-Amino acids are joined by peptide bonds, forming a directional polypeptide chain (N → C). While the peptide bond itself is planar and rigid, rotation around adjacent bonds generates torsion angles (φ and ψ) that define the backbone conformation. Only certain combinations of these angles are sterically allowed, as visualised in the Ramachandran plot.
+Los aminoácidos se unen mediante enlaces peptídicos, formando una cadena polipeptídica direccional (N → C). Si bien el enlace peptídico en sí es planar y rígido, la rotación alrededor de los enlaces adyacentes genera ángulos de torsión (φ y ψ) que definen la conformación de la cadena principal. Solo ciertas combinaciones de estos ángulos están permitidas estéricamente, como se visualiza en el diagrama de Ramachandran.
 
-The primary structure,  the amino acid sequence, encodes all the information required for folding. Sequence determines chemical properties, constrains conformational space, and ultimately enables function. Structural reasoning, therefore, begins with sequence analysis.
+La estructura primaria, la secuencia de aminoácidos, codifica toda la información necesaria para el plegamiento. La secuencia determina las propiedades químicas, restringe el espacio conformacional y, en última instancia, permite la función. El razonamiento estructural, por lo tanto, comienza con el análisis de la secuencia.

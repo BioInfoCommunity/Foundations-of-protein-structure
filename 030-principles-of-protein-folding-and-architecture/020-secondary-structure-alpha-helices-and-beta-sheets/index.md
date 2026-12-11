@@ -1,22 +1,22 @@
 ---
 layout: default
-title: 'Secondary structure: α-helices and β-sheets'
+title: 'Estructura secundaria: hélices α y láminas β'
 ---
 
-# Secondary structure: α-helices and β-sheets
+# Estructura secundaria: α-hélices y láminas β
 
-Secondary structure elements come from regular repeating arrangements of the polypeptide backbone that are primarily stabilised by hydrogen bonds between the carbonyl oxygen of one amino acid and the amide hydrogen of another. While the amino acid backbone is universal, different R-groups tend to prefer different secondary structure conformations.
+Los elementos de estructura secundaria provienen de arreglos regulares y repetitivos del esqueleto polipeptídico que se estabilizan principalmente por enlaces de hidrógeno entre el oxígeno carbonílico de un aminoácido y el hidrógeno amida de otro. Aunque el esqueleto de aminoácidos es universal, diferentes grupos R tienden a preferir diferentes conformaciones de estructura secundaria.
 
-These repeating patterns are more than decorative: they are the building materials that assemble into domains and folds, and they strongly influence which mutations are structurally tolerated.
+Estos patrones repetitivos son más que decorativos: son los materiales de construcción que se ensamblan en dominios y pliegues, y que influyen fuertemente en qué mutaciones son estructuralmente toleradas.
 
-To understand why certain backbone conformations are so prevalent, we must first understand the hydrogen bond, the interaction that directly defines the geometry of alpha-helices and beta-sheets.
+Para entender por qué ciertas conformaciones del esqueleto son tan prevalentes, primero debemos entender el enlace de hidrógeno, la interacción que define directamente la geometría de las α-hélices y las láminas β.
 
-## **Hydrogen bo****nding**
+## **Enlace de hidrógeno**
 
-A hydrogen bond forms when a hydrogen atom covalently bonded to an electronegative atom, most commonly nitrogen (N-H) or oxygen (O-H), is attracted to a second electronegative atom nearby. To picture why this happens, imagine that electrons in a molecule are not perfectly shared. Atoms like oxygen and nitrogen are “electron-hungry”: they pull the shared electron cloud towards themselves, leaving the hydrogen atom with a slight positive charge. This electron-depleted hydrogen is then attracted to a lone pair of electrons on a neighbouring nitrogen or oxygen, which carries a slight negative charge. The result is a weak but directional electrostatic attraction: the hydrogen bond. Geometry matters; the interaction is strongest when the donor atom, hydrogen, and acceptor atom are roughly collinear, and weakens as this angle deviates.
+Un enlace de hidrógeno se forma cuando un átomo de hidrógeno unido covalentemente a un átomo electronegativo, más comúnmente nitrógeno (N-H) u oxígeno (O-H), se atrae a un segundo átomo electronegativo cercano. Para imaginar por qué esto sucede, piensa que los electrones en una molécula no se comparten perfectamente. Átomos como el oxígeno y el nitrógeno son “ávidos de electrones”: atraen la nube de electrones compartida hacia sí mismos, dejando al átomo de hidrógeno con una ligera carga positiva. Este hidrógeno con deficiencia de electrones se atrae entonces a un par de electrones solitarios en un nitrógeno u oxígeno vecino, que lleva una ligera carga negativa. El resultado es una atracción electrostática débil pero direccional: el enlace de hidrógeno. La geometría importa; la interacción es más fuerte cuando el átomo donador, el hidrógeno y el átomo aceptor están aproximadamente colineales, y se debilita a medida que este ángulo se desvía.
 
-A single hydrogen bond is relatively weak. But the backbone of every amino acid contains both a hydrogen bond donor (the amide N–H) and a hydrogen bond acceptor (the carbonyl C=O), giving the polypeptide chain an intrinsic capacity to form a dense, repeating network of hydrogen bonds. It is precisely this network that drives the formation of alpha-helices and beta-sheets: individually modest interactions that, when aligned into a regular pattern, create remarkably stable and well-defined structures.
+Un solo enlace de hidrógeno es relativamente débil. Pero el esqueleto de cada aminoácido contiene tanto un donador de enlace de hidrógeno (el amida N–H) como un aceptor de enlace de hidrógeno (el carbonilo C=O), lo que le da a la cadena polipeptídica una capacidad intrínseca para formar una red densa y repetitiva de enlaces de hidrógeno. Es precisamente esta red la que impulsa la formación de α-hélices y láminas β: interacciones individualmente modestas que, cuando se alinean en un patrón regular, crean estructuras notablemente estables y bien definidas.
 
-It is energetically very unfavourable not to form a hydrogen bond, because it would leave one or more partial or full charges uncompensated. Thus, in protein structure, nearly all potential hydrogen-bond donors and acceptors are participating in such interactions, either between polar groups of the protein itself or with water molecules.
+Es energéticamente muy desfavorable no formar un enlace de hidrógeno, porque dejaría una o más cargas parciales o completas sin compensar. Por lo tanto, en la estructura de las proteínas, casi todos los donantes y aceptores potenciales de enlaces de hidrógeno participan en tales interacciones, ya sea entre grupos polares de la propia proteína o con moléculas de agua.
 
-It is also worth noting that hydrogen bond strength is context-dependent: a backbone H-bond buried in a helix contributes more energetically than one at a solvent-exposed surface, where water molecules compete for the same donor and acceptor groups.
+También vale la pena señalar que la fuerza del enlace de hidrógeno depende del contexto: un enlace H del esqueleto enterrado en una hélice contribuye más energéticamente que uno en una superficie expuesta al disolvente, donde las moléculas de agua compiten por los mismos grupos donadores y aceptores.

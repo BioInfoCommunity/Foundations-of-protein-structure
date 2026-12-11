@@ -1,29 +1,29 @@
 ---
 layout: default
-title: 'Binding site'
+title: 'Sitio de unión'
 ---
 
-# Binding site
+# Sitio de unión
 
-## **Macromolecule recognition**
+## **Reconocimiento de macromoléculas**
 
-The specific recognition of a macromolecule by a protein usually involves interactions over a large contiguous surface area (hundreds of square Ångstroms) or over several discrete binding regions. The macromolecule makes many points of contact with the protein’s surface, and these interactions provide substantial binding energy.
+El reconocimiento específico de una macromolécula por una proteína usualmente involucra interacciones sobre una gran área superficial contigua (cientos de Ångstroms cuadrados) o sobre varias regiones de unión discretas. La macromolécula hace muchos puntos de contacto con la superficie de la proteína, y estas interacciones proporcionan una energía de unión sustancial.
 
-Consequently, accurately predicting macromolecule-binding sites on a protein surface is challenging. The most frequently observed sites are protruding loops or large cavities because these provide specific shape complementarity, but relatively flat binding sites also exist. Many binding sites for RNA or DNA involve protruding loops or α-helices that fit into the major and minor grooves of the nucleic acid. Interestingly, these protrusions often lack obvious common features and may not adopt the same structure in the unbound protein as when the ligand is bound.
+Consecuentemente, predecir con precisión los sitios de unión de macromoléculas en la superficie de una proteína es desafiante. Los sitios más frecuentemente observados son los bucles sobresalientes o las grandes cavidades porque estos proporcionan una complementariedad de forma específica, pero también existen sitios de unión relativamente planos. Muchos sitios de unión para el ARN o el ADN involucran bucles sobresalientes o α-hélices que encajan en los surcos mayor y menor del ácido nucleico. Interesantemente, estas protuberancias a menudo carecen de características comunes obvias y pueden no adoptar la misma estructura en la proteína no unida que cuando el ligando está unido.
 
-### **Small molecule binding sites**
+### **Sitios de unión de moléculas pequeñas**
 
-Many biologically important ligands are small molecules: enzyme substrates, cofactors that contribute to catalysis, and allosteric effectors that modulate enzyme activity from remote sites. Such small molecules typically bind at deep pockets or clefts on the protein surface, except in certain cases when they are buried within the protein interior.
+Muchos ligandos biológicamente importantes son moléculas pequeñas: sustratos enzimáticos, cofactores que contribuyen a la catálisis y efectores alostéricos que modulan la actividad enzimática desde sitios remotos. Estas moléculas pequeñas típicamente se unen en bolsillos o hendiduras profundas en la superficie de la proteína, excepto en ciertos casos cuando están enterradas dentro del interior de la proteína.
 
-Deep binding pockets offer several advantages:
+Los bolsillos de unión profundos ofrecen varias ventajas:
 
-* They allow the protein to envelop the ligand, using shape complementarity to provide specificity
-* They hinder water access to the bound ligand, which can be important for many enzyme reactions
-* They can provide unusual microenvironments (very hydrophobic, highly charged, etc.)
-* They enable even a small molecule to make enough contact points for strong binding
+* Permiten que la proteína envuelva al ligando, utilizando la complementariedad de forma para proporcionar especificidad
+* Dificultan el acceso del agua al ligando unido, lo cual puede ser importante para muchas reacciones enzimáticas
+* Pueden proporcionar microambientes inusuales (muy hidrofóbicos, altamente cargados, etc.)
+* Permiten que incluso una molécula pequeña haga suficientes puntos de contacto para una unión fuerte
 
-This characteristic means binding sites can often be identified even in unliganded protein structures.
+Esta característica significa que los sitios de unión a menudo se pueden identificar incluso en estructuras de proteínas no ligadas.
 
-### **Access to buried sites**
+### **Acceso a sitios enterrados**
 
-When a ligand binds in an interior cavity, it must be able to diffuse through the protein structure. Protein structural flexibility facilitates this penetration, even for relatively large substrates. Computer simulations suggest that there can be multiple pathways by which a ligand can “worm” its way into a buried cavity. Alternatively, the enzyme may exist in open and closed states, with substrate binding to the open form triggering a conformational change (domain or flap closure) that sequesters the active site.
+Cuando un ligando se une en una cavidad interior, debe poder difundirse a través de la estructura de la proteína. La flexibilidad estructural de la proteína facilita esta penetración, incluso para sustratos relativamente grandes. Las simulaciones por computadora sugieren que puede haber múltiples vías por las cuales un ligando puede “abrirse camino” hacia una cavidad enterrada. Alternativamente, la enzima puede existir en estados abiertos y cerrados, con la unión del sustrato al estado abierto desencadenando un cambio conformacional (cierre de dominio o solapa) que secuestra el sitio activo.

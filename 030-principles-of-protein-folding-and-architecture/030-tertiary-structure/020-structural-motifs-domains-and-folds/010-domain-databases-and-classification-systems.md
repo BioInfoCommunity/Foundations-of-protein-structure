@@ -1,23 +1,23 @@
 ---
 layout: default
-title: 'Domain databases and classification systems'
+title: 'Bases de datos de dominios y sistemas de clasificación'
 ---
 
-# Domain databases and classification systems
+# Bases de datos de dominios y sistemas de clasificación
 
-Given the central importance of domains to protein structure and function, several major databases have been developed to catalogue and classify them. Each takes a somewhat different philosophical approach, but all aim to organise the universe of protein domains into understandable families.
+Dado el papel central de los dominios en la estructura y función de las proteínas, se han desarrollado varias bases de datos importantes para catalogarlos y clasificarlos. Cada una adopta un enfoque filosófico algo diferente, pero todas tienen como objetivo organizar el universo de los dominios proteicos en familias comprensibles.
 
-Structure-based classification systems organise domains by their three-dimensional architecture rather than sequence similarity. **CATH (Class, Architecture, Topology, Homology)** is a hierarchical system that groups domains at multiple levels. At the broadest level, domains are classified by their secondary structure composition at 4 levels:
+Los sistemas de clasificación basados en la estructura organizan los dominios por su arquitectura tridimensional en lugar de la similitud de la secuencia. **CATH (Clase, Arquitectura, Topología, Homología)** es un sistema jerárquico que agrupa los dominios en múltiples niveles. En el nivel más amplio, los dominios se clasifican por su composición de estructura secundaria en 4 niveles:
 
-* **Class**: Domains share the same secondary structure composition (alpha, beta, mixed).
-* **Architecture**: Domains with the same arrangement of secondary structure segments.
-* **Topology**: Domains with the same arrangement and connectivity of secondary structure segments.
-* **Homology**: Domains with evidence for an evolutionary relationship.
+* **Clase**: Los dominios comparten la misma composición de estructura secundaria (alfa, beta, mixta).
+* **Arquitectura**: Dominios con el mismo arreglo de segmentos de estructura secundaria.
+* **Topología**: Dominios con el mismo arreglo y conectividad de segmentos de estructura secundaria.
+* **Homología**: Dominios con evidencia de una relación evolutiva.
 
-**SCOP (Structural Classification of Proteins)** follows a similar hierarchical philosophy but emphasises evolutionary relationships and expert curation. Both CATH and SCOP reveal an important principle: there are far fewer protein folds than there are protein sequences. While evolution has generated millions of different protein sequences, these sequences adopt only a few thousand distinct structural folds. This conservation of structure over evolutionary time reflects both the constraints of protein physics; only certain architectures are stable; and the success of certain structural solutions that have been reused and adapted for many different functions.
+**SCOP (Clasificación Estructural de Proteínas)** sigue una filosofía jerárquica similar, pero enfatiza las relaciones evolutivas y la curación por expertos. Tanto CATH como SCOP revelan un principio importante: hay mucho menos pliegues de proteínas que secuencias de proteínas. Si bien la evolución ha generado millones de diferentes secuencias de proteínas, estas secuencias adoptan solo unos pocos miles de pliegues estructurales distintos. Esta conservación de la estructura a lo largo del tiempo evolutivo refleja tanto las limitaciones de la física de las proteínas; solo ciertas arquitecturas son estables; como el éxito de ciertas soluciones estructurales que se han reutilizado y adaptado para muchas funciones diferentes.
 
-This hierarchical classification helps researchers identify structural and functional relationships between proteins, even when sequence similarity is too low to detect directly.
+Esta clasificación jerárquica ayuda a los investigadores a identificar relaciones estructurales y funcionales entre proteínas, incluso cuando la similitud de la secuencia es demasiado baja para detectarse directamente.
 
-As mentioned earlier, proteins can be composed of multiple domains with cooperative functions, and domain recombination is a major source of natural functional diversity. This modular architecture enables the evolutionary creativity we observe across the tree of life.
+Como se mencionó anteriormente, las proteínas pueden estar compuestas por múltiples dominios con funciones cooperativas, y la recombinación de dominios es una fuente importante de diversidad funcional natural. Esta arquitectura modular permite la creatividad evolutiva que observamos en el árbol de la vida.
 
-This classification scheme is not just academic. When you determine or predict the structure of a new protein, recognising its structural class immediately suggests possible functions and guides your analysis.
+Este esquema de clasificación no es solo académico. Cuando determinas o predices la estructura de una nueva proteína, reconocer su clase estructural sugiere inmediatamente posibles funciones y guía tu análisis.

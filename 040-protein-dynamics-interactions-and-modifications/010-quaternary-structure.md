@@ -1,24 +1,24 @@
 ---
 layout: default
-title: 'Quaternary structure'
+title: 'Estructura cuaternaria'
 ---
 
-# Quaternary structure
+# Estructura cuaternaria
 
-Proteins rarely act alone. Their functions are almost always defined by their interactions with other molecules, including other proteins, nucleic acids, lipids, and small molecules. The quaternary structure refers to the assembly of two or more individual polypeptide chains (subunits) into a larger, functional complex.
+Las proteínas rara vez actúan solas. Sus funciones casi siempre se definen por sus interacciones con otras moléculas, incluyendo otras proteínas, ácidos nucleicos, lípidos y moléculas pequeñas. La estructura cuaternaria se refiere al ensamblaje de dos o más cadenas polipeptídicas individuales (subunidades) en un complejo funcional más grande.
 
-This level of organisation opens up functional possibilities that are impossible for monomeric proteins. Quaternary structure allows the formation of catalytic or binding sites at the interface between subunits, creates opportunities for cooperative behaviour and regulation, and enables proteins to form large macromolecular machines with multiple activities.
+Este nivel de organización abre posibilidades funcionales imposibles para las proteínas monoméricas. La estructura cuaternaria permite la formación de sitios catalíticos o de unión en la interfaz entre subunidades, crea oportunidades para un comportamiento cooperativo y una regulación, y permite que las proteínas formen grandes máquinas macromoleculares con múltiples actividades.
 
-## **Oligomeric assemblies: homomers and heteromers**
+## **Ensamblajes oligoméricos: homómeros y heterómeros**
 
-Protein assemblies composed of more than one polypeptide chain are called oligomers, and the individual chains are termed monomers or subunits. These assemblies can contain two (dimers), three (trimers), four (tetramers), or even more subunits.
+Los ensamblajes de proteínas compuestos por más de una cadena polipeptídica se denominan oligómeros, y las cadenas individuales se denominan monómeros o subunidades. Estos ensamblajes pueden contener dos (dímeros), tres (trímeros), cuatro (tetrámeros) o incluso más subunidades.
 
-Some oligomers contain only one kind of monomer, while others are made up of two or more different chains:
+Algunos oligómeros contienen solo un tipo de monómero, mientras que otros están formados por dos o más cadenas diferentes:
 
-* Oligomers composed of only one type of monomer are prefixed homo, for example, homotrimer.
-* Oligomers composed of different monomers are prefixed hetero; for example, hemoglobin, which contains two alpha and two beta chains, is a heterotetramer.
+* Los oligómeros compuestos por solo un tipo de monómero se prefijan con homo, por ejemplo, homotrímero.
+* Los oligómeros compuestos por diferentes monómeros se prefijan con hetero; por ejemplo, la hemoglobina, que contiene dos cadenas alfa y dos cadenas beta, es un heterotetrámero.
 
-The number and kinds of subunits in an assembly, together with their relative positions in the structure, constitute the quaternary structure of an assembly.
+El número y los tipos de subunidades en un ensamblaje, junto con sus posiciones relativas en la estructura, constituyen la estructura cuaternaria del ensamblaje.
 
 <div style="max-width: 850px; margin: 0 auto; text-align: center;">
   <img loading="lazy" decoding="async" src="https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/wp-content/uploads/sites/311/2026/02/image-1.png"
@@ -27,20 +27,20 @@ The number and kinds of subunits in an assembly, together with their relative po
        height="700"
        style="display: block; margin-left: auto; margin-right: auto;">
 </div>
-<figcaption style="text-align:center; color:#54585a; margin:0.5em 20px 1.5em; font-size:16px; line-height:1.45;">  <strong>Diversity in protein quaternary structure.</strong>
-  Protein oligomers are classified by the number and type of their constituent subunits.
-  Homomers (e.g., homotrimer a<sub style="font-size:0.8em; vertical-align:-0.2em;">3</sub>,
-  homopentamer a<sub style="font-size:0.8em; vertical-align:-0.2em;">5</sub>) consist of identical polypeptide chains, often displaying high rotational symmetry.
-  Heteromers (e.g., heterotrimer abc, heterotetramer abcd) are composed of distinct subunits, allowing for complex interfaces and specialized functional regulation.
+<figcaption style="text-align:center; color:#54585a; margin:0.5em 20px 1.5em; font-size:16px; line-height:1.45;">  <strong>Diversidad en la estructura cuaternaria de las proteínas.</strong>
+  Los oligómeros de proteínas se clasifican por el número y el tipo de sus subunidades constituyentes.
+  Los homómeros (por ejemplo, homotrímero a<sub style="font-size:0.8em; vertical-align:-0.2em;">3</sub>,
+  homopentámero a<sub style="font-size:0.8em; vertical-align:-0.2em;">5</sub>) consisten en cadenas polipeptídicas idénticas, a menudo mostrando una alta simetría rotacional.
+  Los heterómeros (por ejemplo, heterotrímero abc, heterotetrámero abcd) están compuestos por subunidades distintas, lo que permite interfaces complejas y una regulación funcional especializada.
 </figcaption>
 
-## **Symmetry in protein assemblies**
+## **Simetría en los ensamblajes de proteínas**
 
-Protein assemblies built of identical subunits are usually symmetric.  This isn’t coincidental; it’s a geometric necessity. For identical subunits to interact, each must possess a binding region and its complementary binding region. The most efficient way to achieve this is through symmetric arrangements where each subunit occupies an equivalent position relative to its neighbours.
+Los ensamblajes de proteínas construidos a partir de subunidades idénticas suelen ser simétricos. Esto no es una coincidencia; es una necesidad geométrica. Para que las subunidades idénticas interactúen, cada una debe poseer una región de unión y su región de unión complementaria. La forma más eficiente de lograr esto es a través de arreglos simétricos donde cada subunidad ocupa una posición equivalente en relación con sus vecinas.
 
-So powerful is the tendency toward symmetry that it even influences oligomers composed of nonidentical polypeptide chains. Many of these proteins are pseudosymmetric, as seen in hemoglobin and the proteasome, where slight differences between subunits create an almost, but not quite, symmetric arrangement.
+Tan poderosa es la tendencia hacia la simetría que incluso influye en los oligómeros compuestos por cadenas polipeptídicas no idénticas. Muchas de estas proteínas son seudo simétricas, como se ve en la hemoglobina y el proteasoma, donde ligeras diferencias entre las subunidades crean un arreglo casi, pero no del todo, simétrico.
 
-The irregular surfaces of proteins enable them to bind specific ligands and associate specifically with other proteins; this surface chemistry is what underlies the formation of quaternary structure.
+Las superficies irregulares de las proteínas les permiten unirse a ligandos específicos y asociarse específicamente con otras proteínas; esta química superficial es lo que subyace a la formación de la estructura cuaternaria.
 
 <div class="molstar-viewer">
   <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />

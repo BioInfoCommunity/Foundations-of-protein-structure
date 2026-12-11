@@ -1,25 +1,25 @@
 ---
 layout: default
-title: 'Post-Translational Modifications and protein localisation'
+title: 'Modificaciones postraduccionales y localización de proteínas'
 ---
 
-# Post-Translational Modifications and protein localisation
+# Modificaciones Post-Traduccionales y localización de proteínas
 
-## **Post-Translational Modifications (PTMs)**
+## **Modificaciones Post-Traduccionales (MPTs)**
 
-The information in a gene (the amino acid sequence) is not always enough to define a protein’s function. Once synthesised, some proteins are subject to a vast system of chemical “edits” and “shipping labels,” the addition of which is controlled by a huge suite of enzymes. This is called ‘post-translational’ modification. This is the primary way a cell regulates the function of its proteins in real time, much faster than the hours or days it takes to transcribe and translate a new protein.
+La información en un gen (la secuencia de aminoácidos) no siempre es suficiente para definir la función de una proteína. Una vez sintetizadas, algunas proteínas están sujetas a un vasto sistema de “ediciones” químicas y “etiquetas de envío”, cuya adición está controlada por una gran variedad de enzimas. Esto se denomina modificación ‘post-traduccional’. Esta es la principal forma en que una célula regula la función de sus proteínas en tiempo real, mucho más rápido que las horas o los días que tarda en transcribir y traducir una nueva proteína.
 
-Chemical groups are chemically conjugated to the protein, predominantly on specific amino acid side chains, by enzymes that have evolved to do this task. The UniProt PTM list catalogues more than 600 different types of modifications. based on the UniProt Knowledgebase controlled vocabulary ([Release 2026\_01](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/docs/ptmlist.txt)).
+Grupos químicos se conjugan químicamente a la proteína, predominantemente en cadenas laterales específicas de aminoácidos, por enzimas que han evolucionado para realizar esta tarea. La lista de MPTs de UniProt cataloga más de 600 tipos diferentes de modificaciones, basada en el vocabulario controlado de la base de conocimiento de UniProt ([Release 2026\_01](https://ftp.uniprot.org/pub/databases/uniprot/current_release/knowledgebase/complete/docs/ptmlist.txt)).
 
-The most common modifications are:
+Las modificaciones más comunes son:
 
-1. **Phosphorylation**, where phosphate groups are added to serine, threonine, tyrosine (and rarely histidine and aspartate).
-2. **Glycosylation**, where chains or one or more carbohydrate groups are covalently bonded to asparagine or serine and threonine.
-3. **Ubiquitination**, where a small protein called ubiquitin is attached to lysine residues. This modification is used to signal that the ‘tagged protein’ needs to be disposed of.
-4. **Acetylation**, where an acetyl group is added to lysine. This modification is used commonly to control DNA packaging and is important for gene regulation.
-5. **Methylation**, where a methyl group is added to lysine or arginine. Similar to acetylation this modification is important for DNA packaging and gene regulation.
+1. **Fosforilación**, donde grupos fosfato se añaden a serina, treonina, tirosina (y raramente histidina y aspartato).
+2. **Glicosilación**, donde cadenas o uno o más grupos de carbohidratos se unen covalentemente a asparagina o serina y treonina.
+3. **Ubiquitinación**, donde una pequeña proteína llamada ubiquitina se une a residuos de lisina. Esta modificación se utiliza para señalar que la proteína ‘etiquetada’ necesita ser desechada.
+4. **Acetilación**, donde un grupo acetilo se añade a lisina. Esta modificación se utiliza comúnmente para controlar el empaquetamiento del ADN y es importante para la regulación génica.
+5. **Metilación**, donde un grupo metilo se añade a lisina o arginina. Similar a la acetilación, esta modificación es importante para el empaquetamiento del ADN y la regulación génica.
 
-Post-translational modifications can alter the structure and/or charge of a protein and may even change the interactions the protein can mediate. There are other forms of post-translational modification that can also alter the stability and, in some cases, the tertiary structure of folded protein. Some of these modifications, such as phosphorylation and N-acetylation, are reversible and can act as conformational switches.
+Las modificaciones post-traduccionales pueden alterar la estructura y/o la carga de una proteína e incluso cambiar las interacciones que la proteína puede mediar. Existen otras formas de modificación post-traduccional que también pueden alterar la estabilidad y, en algunos casos, la estructura terciaria de la proteína plegada. Algunas de estas modificaciones, como la fosforilación y la N-acetilación, son reversibles y pueden actuar como interruptores conformacionales.
 
 <div class="molstar-viewer">
     <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />
@@ -8662,10 +8662,10 @@ Post-translational modifications can alter the structure and/or charge of a prot
     </script>
 </div>
 
-## **Signal peptides and localisation**
+## **Péptidos señal y localización**
 
-Signal peptides are short 16–30 amino acid sequences typically found at the N-terminus of proteins. Standard signal peptides contain a defined cleavage site for signal peptidase. Less commonly, signal peptides occur at the C-terminus and feature non-canonical cleavage motifs.
+Los péptidos señal son secuencias cortas de 16–30 aminoácidos que se encuentran típicamente en el N-terminal de las proteínas. Los péptidos señal estándar contienen un sitio de escisión definido para la señal peptidasa. Con menos frecuencia, los péptidos señal ocurren en el C-terminal y presentan motivos de escisión no canónicos.
 
-These signals play a key role in directing nascent peptides to the secretory pathway and determining their final localisation in the endoplasmic reticulum, Golgi apparatus, plasma membrane, or extracellular space.
+Estas señales juegan un papel clave en la dirección de los péptidos nacientes a la vía secretora y en la determinación de su localización final en el retículo endoplásmico, el aparato de Golgi, la membrana plasmática o el espacio extracelular.
 
-After translocation, signal peptides are typically removed by signal peptidases, enzymes that cleave them.
+Después de la translocación, los péptidos señal son típicamente removidos por las señal peptidasa, enzimas que los escinden.
