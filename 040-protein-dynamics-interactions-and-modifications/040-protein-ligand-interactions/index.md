@@ -1,27 +1,27 @@
 ---
 layout: default
-title: 'Protein-ligand interactions'
+title: 'Interacciones proteína-ligando'
 ---
 
-# Protein-ligand interactions
+# Interacciones proteína-ligando
 
-## **Active sites**
+## **Sitios activos**
 
-Enzyme active sites are typically pockets or clefts where substrates bind and chemical reactions occur. These sites are not mere passive binding cavities but highly evolved microenvironments optimized for catalysis. Deep burial within the protein interior allows active sites to exclude water when necessary, create unusual electrostatic environments, and precisely position catalytic groups. The active site brings together amino acid side chains that may be distant in the primary sequence but converge in three-dimensional space to form the catalytic apparatus.
+Los sitios activos de las enzimas suelen ser bolsillos o hendiduras donde se unen los sustratos y ocurren las reacciones químicas. Estos sitios no son simples cavidades de unión pasivas, sino microambientes altamente evolucionados optimizados para la catalización. La profunda enterrada en el interior de la proteína permite a los sitios activos excluir el agua cuando sea necesario, crear entornos electrostáticos inusuales y posicionar con precisión los grupos catalíticos. El sitio activo reúne cadenas laterales de aminoácidos que pueden estar distantes en la secuencia primaria pero convergen en el espacio tridimensional para formar el aparato catalítico.
 
-## **Catalytic motifs**
+## **Motivos catalíticos**
 
-Specific catalytic arrangements are highly effective and widely reused in natural enzymes. For example, canonical catalytic triads are composed of an acid (e.g., Asp or Glu), a base (e.g., His), and a nucleophile (e.g., Ser, Cys, or Thr), which coordinate to facilitate hydrolysis and transfer reactions.
+Disposiciones catalíticas específicas son altamente efectivas y ampliamente reutilizadas en enzimas naturales. Por ejemplo, los triadas catalíticas canónicas están compuestas por un ácido (por ejemplo, Asp o Glu), una base (por ejemplo, His) y un nucleófilo (por ejemplo, Ser, Cys o Thr), que coordinan para facilitar las reacciones de hidrólisis y transferencia.
 
-Amino acid side chains are typically poor nucleophiles on their own and require activation through precise geometric arrangement within the triad. For instance, the acidic residue forms a hydrogen bond with the base, polarising it, which then abstracts a proton and activates the nucleophile. This catalytic motif often combines with additional structural features, such as a well-defined oxyanion hole, to stabilise catalytic intermediates and lower the activation energy of the reaction.
+Las cadenas laterales de aminoácidos son típicamente malos nucleófilos por sí mismos y requieren activación a través de un arreglo geométrico preciso dentro del triad. Por ejemplo, el residuo ácido forma un enlace de hidrógeno con la base, polarizándola, que luego abstrae un protón y activa el nucleófilo. Este motivo catalítico a menudo se combina con características estructurales adicionales, como un agujero de oxianión bien definido, para estabilizar los intermediarios catalíticos y reducir la energía de activación de la reacción.
 
-### **Substrate specificity and active site geometry**
+### **Especificidad del sustrato y geometría del sitio activo**
 
-The geometry of the active site determines not only the catalytic mechanism but also the enzyme’s substrate specificity. The substrate must be positioned precisely to facilitate catalysis.
+La geometría del sitio activo determina no solo el mecanismo catalítico, sino también la especificidad del sustrato de la enzima. El sustrato debe posicionarse con precisión para facilitar la catalización.
 
-An elegant demonstration of this principle comes from **inert mutants**, enzymes engineered by substituting a catalytic residue. The synthetic mutant loses catalytic ability but retains specificity for binding the target substrate. This strategy is commonly used to study the binding mode of an enzyme and its substrate without the complication of turnover.
+Una elegante demostración de este principio proviene de **mutantes inertes**, enzimas diseñadas mediante la sustitución de un residuo catalítico. El mutante sintético pierde la capacidad catalítica pero conserva la especificidad para unirse al sustrato objetivo. Esta estrategia se utiliza comúnmente para estudiar el modo de unión de una enzima y su sustrato sin la complicación del giro.
 
-Many enzymes undergo substantial conformational changes upon substrate binding. For example, phosphoglycerate kinase undergoes a dramatic domain closure that brings catalytic residues into proper alignment only after substrate binds, ensuring that catalysis occurs only when substrate is present.
+Muchas enzimas experimentan cambios conformacionales sustanciales al unirse al sustrato. Por ejemplo, la fosfoglicerato cinasa experimenta un cierre de dominio dramático que alinea los residuos catalíticos correctamente solo después de que el sustrato se une, asegurando que la catalización ocurra solo cuando el sustrato está presente.
 
 <div class="molstar-viewer">
     <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />

@@ -1,10 +1,10 @@
 ---
 layout: default
-title: 'Tertiary structure'
+title: 'Estructura terciaria'
 ---
 
-# Tertiary structure
+# Estructura terciaria
 
-Having explored the secondary structure elements of a protein, α-helices and β-sheets and the elements that connect them, we now turn to the next level of structural organisation: tertiary structure. Tertiary structure describes the complete three-dimensional shape adopted by a single polypeptide chain when its secondary-structure elements pack together. While the folding process could, in theory, generate an infinite number of shapes, evolution has converged on a limited set of recurring architectural solutions.
+Después de explorar los elementos de la estructura secundaria de una proteína, hélices α y láminas β y los elementos que las conectan, ahora nos dirigimos al siguiente nivel de organización estructural: la estructura terciaria. La estructura terciaria describe la forma tridimensional completa adoptada por una sola cadena polipeptídica cuando sus elementos de estructura secundaria se empaquetan juntos. Aunque el proceso de plegamiento podría, en teoría, generar un número infinito de formas, la evolución ha convergido en un conjunto limitado de soluciones arquitectónicas recurrentes.
 
-The overall fold is essential for defining a protein’s biochemical function, stability and ability to interact with other protein partners. The tertiary structure is stabilised by weak interactions involving both polar and nonpolar groups.
+El pliegue general es esencial para definir la función bioquímica de una proteína, su estabilidad y su capacidad para interactuar con otras proteínas socias. La estructura terciaria se estabiliza por interacciones débiles que involucran tanto grupos polares como no polares.
