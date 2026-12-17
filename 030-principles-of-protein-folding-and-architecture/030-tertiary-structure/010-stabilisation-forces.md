@@ -1,50 +1,39 @@
 ---
 layout: default
-title: 'Stabilisation forces'
+title: 'Fuerzas de estabilización'
 ---
 
-# Stabilisation forces
+# Fuerzas de estabilización
 
-Once the protein has collapsed into its globular shape, what keeps it in that shape? The native state is maintained by a cooperative network of thousands of weak interactions (non-covalent) and a smaller number of strong ones (covalent). No single force dominates in isolation — rather, the folded state emerges from their collective, cumulative contribution. These interactions fall into two broad categories: non-covalent forces, which are individually weak and reversible, and covalent bonds, which serve as permanent structural anchors ([Pace et al., 2014](https://doi.org/10.1016/j.febslet.2014.05.006)).
+Una vez que la proteína se ha colapsado en su forma globular, ¿qué la mantiene en esa forma? El estado nativo se mantiene por una red cooperativa de miles de interacciones débiles (no covalentes) y un número menor de fuertes (covalentes). Ninguna fuerza domina en aislamiento — más bien, el estado plegado emerge de su contribución colectiva y acumulativa. Estas interacciones se dividen en dos categorías amplias: fuerzas no covalentes, que son individualmente débiles y reversibles, y enlaces covalentes, que sirven como anclajes estructurales permanentes ([Pace et al., 2014](https://doi.org/10.1016/j.febslet.2014.05.006)).
 
-As the chain folds, hydrophobic residues tend to become buried away from water, forming a tightly packed hydrophobic core. This is the primary driving force behind tertiary structure formation and is explored in detail in the “How proteins fold” section. The structural consequence is clear: the interior of virtually every soluble protein is built from nonpolar residues shielded from the aqueous environment. This burial is not just about avoiding water; it also brings these residues into close contact with one another, where a second class of interaction becomes important.
+A medida que la cadena se pliega, los residuos hidrofóbicos tienden a quedar enterrados lejos del agua, formando un núcleo hidrofóbico fuertemente empaquetado. Esta es la fuerza motriz principal detrás de la formación de la estructura terciaria y se explora en detalle en la sección “Cómo se pliegan las proteínas”. La consecuencia estructural es clara: el interior de prácticamente toda proteína soluble está construido a partir de residuos no polares protegidos del entorno acuoso. Este entierro no se trata solo de evitar el agua; también pone a estos residuos en contacto cercano entre sí, donde una segunda clase de interacción se vuelve importante.
 
-## **Van der Waals interactions**
+## **Interacciones de Van der Waals**
 
-Even atoms that carry no charge interact weakly with one another through van der Waals forces. These arise from transient, fluctuating asymmetries in the electron cloud surrounding any atom: at any given instant, the cloud is not perfectly symmetrical, creating a fleeting dipole that induces a complementary dipole in a neighbouring atom. The result is a weak, short-range attraction. Van der Waals interactions have a critical distance dependence; attraction builds as atoms approach, but turns sharply repulsive if they come too close and their electron clouds begin to overlap. This gives each atom an effective “size” and means that atoms in the folded protein settle at an optimal packing distance.
+Incluso los átomos que no llevan carga interactúan débilmente entre sí a través de las fuerzas de van der Waals. Estas surgen de asimetrías transitorias y fluctuantes en la nube de electrones que rodea cualquier átomo: en cualquier instante, la nube no es perfectamente simétrica, creando un dipolo efímero que induce un dipolo complementario en un átomo vecino. El resultado es una atracción débil y de corto alcance. Las interacciones de van der Waals tienen una dependencia crítica de la distancia; la atracción se construye a medida que los átomos se acercan, pero se vuelve repelente si se acercan demasiado y sus nubes de electrones comienzan a superponerse. Esto da a cada átomo un "tamaño" efectivo y significa que los átomos en la proteína plegada se asientan a una distancia de empaquetado óptima.
 
-The hydrophobic core is where van der Waals interactions make their greatest contribution. The methyl and methylene groups of hydrophobic side chains such as leucine and valine are particularly polarisable, making them effective van der Waals partners. While each individual contact contributes only a fraction of a kcal/mol, the interior of a folded protein contains thousands of such contacts, making their collective contribution substantial. Van der Waals interactions diminish rapidly as the interacting species get farther apart, so only atoms that are already close together (about 3.5 Å apart or less) have a chance to participate in such interactions. This is why even conservative mutations that alter side-chain size; for example, replacing a leucine with a valine; can measurably destabilise a tightly packed core: the geometric complementarity is disrupted, and van der Waals contacts are lost.
+El núcleo hidrofóbico es donde las interacciones de van der Waals hacen su mayor contribución. Los grupos metilo y metileno de las cadenas laterales hidrofóbicas como la leucina y la valina son particularmente polarizables, lo que los hace efectivos socios de van der Waals. Aunque cada contacto individual contribuye solo una fracción de kcal/mol, el interior de una proteína plegada contiene miles de tales contactos, haciendo que su contribución colectiva sea sustancial. Las interacciones de van der Waals disminuyen rápidamente a medida que las especies interaccionantes se alejan más, por lo que solo los átomos que ya están cerca (a unos 3.5 Å de distancia o menos) tienen la oportunidad de participar en tales interacciones. Por eso, incluso mutaciones conservadoras que alteran el tamaño de la cadena lateral, por ejemplo, reemplazando una leucina con una valina, pueden desestabilizar un núcleo fuertemente empaquetado: la complementariedad geométrica se ve interrumpida y se pierden los contactos de van der Waals.
 
-A given van der Waals interaction is extremely weak, but in proteins, they sum up to a substantial energetic contribution.
+## **Interacciones no covalentes**
 
-<div style="max-width: 850px; margin: 0 auto; text-align: center;">
-  <img loading="lazy" decoding="async" src="https://www.ebi.ac.uk/training/online/courses/foundations-protein-structure/wp-content/uploads/sites/311/2026/02/image-28-1024x857.png"
-       alt=""
-       width="700"
-       height="700"
-       style="display: block; margin-left: auto; margin-right: auto;">
-</div>
-<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Summary of the main forces that stabilise protein structures: Hydrogen bonds organise the backbone into regular secondary structures such as α-helices and β-sheets. Covalent disulphide bonds form between cysteine residues, creating sulphur bridges that reinforce structural stability. In addition, hydrophobic interactions drive nonpolar side chains to cluster within the protein core, reducing exposure to water and promoting proper folding. Together, these interactions maintain the protein’s three-dimensional conformation.</figcaption>
+Estas fuerzas son individualmente débiles, transitorias y reversibles. Esta reversibilidad no es un defecto; es una característica. Permite que las proteínas “respiren”, realicen cambios conformacionales e interactúen dinámicamente con socios y ligandos.
 
-## **Non-covalent interactions**
+* **Enlaces de hidrógeno (H-bonds)**: Como se introdujo en la sección de estructura secundaria, los enlaces de hidrógeno del esqueleto definen la geometría de las hélices y las hojas. A nivel terciario, se forma una red adicional de enlaces de hidrógeno entre cadenas laterales polares y entre cadenas laterales y moléculas de agua en la superficie de la proteína. Estos enlaces no solo contribuyen energéticamente, sino que imponen especificidad, limitando exactamente qué conformaciones e interfaces de unión son accesibles. Al analizar una estructura, rastrear las redes de H-bonds entre cadenas laterales a menudo revela qué residuos son críticos para la estabilidad o la función.
+* **Interacciones iónicas (puentes salinos)**: Las fuertes atracciones electrostáticas pueden formarse entre cadenas laterales de carga opuesta, como la amina positivamente cargada de la Lisina (NH<sub>3</sub><sup>+</sup>) y el carboxilato negativamente cargado del Glutamato (COO-). Cuando dos residuos de carga opuesta están en proximidad cercana (~ dentro de 4 Å), forman un puente salino. Estos "puentes salinos" pueden actuar como cerraduras en la superficie de la proteína, pero su fuerza depende en gran medida del entorno local (pH y concentración de sal).
 
-These forces are individually weak, transient, and reversible.  This reversibility is not a flaw; it is a feature. It allows proteins to “breathe,” undergo conformational changes, and interact dynamically with partners and ligands.
+## **Interacciones aromáticas**
 
-* **Hydrogen Bonds (H-bonds)**: As introduced in the secondary structure section, backbone hydrogen bonds define the geometry of helices and sheets. At the tertiary level, an additional network of hydrogen bonds forms between polar side chains and between side chains and water molecules at the protein surface. These bonds don’t just contribute energetically, they impose specificity, constraining exactly which conformations and binding interfaces are accessible. When analysing a structure, tracking H-bond networks between side chains often reveals which residues are critical for stability or function.
-* **Ionic interactions (salt bridges)**: Strong electrostatic attractions can form between oppositely charged side chains, such as the positively charged amine of Lysine (NH<sub>3</sub><sup>+</sup>) and the negatively charged carboxylate of Glutamate (COO-). When two oppositely charged residues are in close proximity (~ within 4 Å), they form a salt bridge. These “salt bridges” can act as latches on the protein surface, but their strength depends heavily on the local environment (pH and salt concentration).
+Los residuos aromáticos (Fenilalanina, Tirosina, Triptófano) poseen sistemas de anillos ricos en **π**-electrones deslocalizados (nubes de electrones circulantes por encima y por debajo del anillo). Estas nubes de electrones pueden interactuar entre sí y con grupos cargados de dos maneras principales:
 
-## **Aromatic interactions**
+* **Apilamiento π-π**: Dos anillos aromáticos se apilan paralelos o perpendiculares (en forma de T) entre sí, estabilizando el núcleo hidrofóbico.
+* **Interacciones catión-π**: Un residuo positivamente cargado (como la Arginina) puede sentarse plano contra la cara rica en electrones de un anillo aromático. Esta es una interacción sorprendentemente fuerte.
 
-Aromatic residues (Phenylalanine, Tyrosine, Tryptophan) possess ring systems rich in delocalised **π**-electrons (clouds of circulating electrons above and below the ring). These electron clouds can interact with one another and with charged groups in two main ways:
+## **Interacciones covalentes**
 
-* **π-π stacking:** Two aromatic rings stack parallel or perpendicular (T-shaped) to one another, stabilising the hydrophobic core.
-* **Cation-** **π interactions:** A positively charged residue (like Arginine) can sit flat against the electron-rich face of an aromatic ring. This is a surprisingly strong interaction.
+Mientras que las fuerzas no covalentes dan forma al pliegue, algunas proteínas se refuerzan con enlaces covalentes que actúan como anclajes permanentes.
 
-## **Covalent Interactions**
-
-While non-covalent forces shape the fold, some proteins are reinforced by covalent bonds that act as permanent anchors.
-
-**Disulphide Bonds.** In harsh environments (such as the extracellular space), where weak forces might fail, proteins are often reinforced by covalent “staples”. Pairs of Cysteine residues can undergo oxidation to form a sulphur-sulphur bond (S-S). This linkage locks distant parts of the chain together, preventing the protein from unfolding even under thermal stress. Disulphide bonds are only broken at high temperatures, acidic pH or in the presence of reductants.
+**Enlaces disulfuro.** En ambientes hostiles (como el espacio extracelular), donde las fuerzas débiles podrían fallar, las proteínas a menudo se refuerzan con “grapas” covalentes. Los pares de residuos de Cisteína pueden sufrir oxidación para formar un enlace azufre-azufre (S-S). Este enlace bloquea partes distantes de la cadena, impidiendo que la proteína se desdoble incluso bajo estrés térmico. Los enlaces disulfuro solo se rompen a altas temperaturas, pH ácido o en presencia de reductores.
 
 <div class="molstar-viewer">
     <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />
@@ -1951,7 +1940,7 @@ While non-covalent forces shape the fold, some proteins are reinforced by covale
     </script>
 </div>
 
-**Metal coordination.** A common interaction in proteins is the coordination of a metal ion to protein side chains; the coordinate covalent bonds between the protein and the metal ion form a type of internal metal chelate. A given protein can have more than one stabilising metal ion binding site. The metal ions that most commonly form such chelates are Calcium (Ca²⁺), Iron (Fe²⁺/³⁺) and Zinc (Zn2+). Sometimes when these metal ions are removed by chelating agents (e.g. EDTA), the protein remains folded, although less stable, under physiological conditions. In other cases, removal of the metal ions from the protein leads to denaturation.
+**Coordinación de metales.** Una interacción común en las proteínas es la coordinación de un ion metálico con las cadenas laterales de la proteína; los enlaces covalentes de coordinación entre la proteína y el ion metálico forman un tipo de quelato metálico interno. Una proteína dada puede tener más de un sitio de unión de ion metálico estabilizador. Los iones metálicos que más comúnmente forman tales quelatos son Calcio (Ca²⁺), Hierro (Fe²⁺/³⁺) y Zinc (Zn²⁺). A veces, cuando estos iones metálicos son removidos por agentes quelantes (por ejemplo, EDTA), la proteína permanece plegada, aunque menos estable, bajo condiciones fisiológicas. En otros casos, la eliminación de los iones metálicos de la proteína lleva a la desnaturalización.
 
 <div class="molstar-viewer">
     <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />
@@ -3604,4 +3593,4 @@ While non-covalent forces shape the fold, some proteins are reinforced by covale
     </script>
 </div>
 
-**Cofactor binding.** Some proteins are additionally stabilised by the covalent or tight non-covalent binding of organic or organometallic cofactors at or near the active site. These cofactors can make important contributions to both fold stability and function.
+**Unión de cofactores.** Algunas proteínas se estabilizan además por la unión covalente o no covalente estrecha de cofactores orgánicos o organometálicos en o cerca del sitio activo. Estos cofactores pueden hacer importantes contribuciones tanto a la estabilidad del pliegue como a la función.

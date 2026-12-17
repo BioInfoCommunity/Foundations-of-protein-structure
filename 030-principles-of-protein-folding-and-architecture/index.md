@@ -1,17 +1,17 @@
 ---
 layout: default
-title: 'Principles of protein folding and architecture'
+title: 'Principios de plegamiento y arquitectura de proteínas'
 ---
 
-# Principles of protein folding and architecture
+# Principios del plegamiento y la arquitectura de las proteínas
 
-In the previous section, we introduced amino acids and the geometric constraints of the peptide backbone. We also established that the primary structure (i.e. the amino acid sequence) contains the information needed for a protein to adopt a characteristic three-dimensional shape under the right conditions.
+En la sección anterior, introdujimos los aminoácidos y las restricciones geométricas del esqueleto peptídico. También establecimos que la estructura primaria (es decir, la secuencia de aminoácidos) contiene la información necesaria para que una proteína adopte una forma tridimensional característica bajo las condiciones adecuadas.
 
-Here, we build the next layers of understanding: how regular backbone hydrogen-bonding patterns generate secondary structure, and how those elements pack together into a stable tertiary structure. Along the way, we will connect these structural levels to the physical forces that stabilise proteins, and introduce the modern “energy landscape” view of folding.
+Aquí, construimos las siguientes capas de comprensión: cómo los patrones regulares de enlace de hidrógeno del esqueleto generan la estructura secundaria, y cómo esos elementos se empaquetan juntos en una estructura terciaria estable. A lo largo del camino, conectaremos estos niveles estructurales con las fuerzas físicas que estabilizan las proteínas e introduciremos la visión moderna del "paisaje energético" del plegamiento.
 
-By the end of this section, you will be able to:
+Al final de esta sección, podrás:
 
-* Identify α-helices and β-sheets in a protein structure and describe their hydrogen-bonding patterns.
-* Differentiate between structural motifs, domains, and folds.
-* Analyse tertiary structure through domains and structural classification.
-* Relate protein stability and folding to biological function, including the consequences of misfolding and aggregation.
+* Identificar hélices α y láminas β en una estructura de proteína y describir sus patrones de enlace de hidrógeno.
+* Diferenciar entre motivos estructurales, dominios y pliegues.
+* Analizar la estructura terciaria a través de dominios y clasificación estructural.
+* Relacionar la estabilidad y el plegamiento de las proteínas con la función biológica, incluyendo las consecuencias del plegamiento incorrecto y la agregación.
